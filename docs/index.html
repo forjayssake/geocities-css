@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Getting started - remembering-gc</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="gc-theme-white">
+  <a class="docs-skip" href="#main">Skip to the content</a>
+  <div class="gc-page gc-page-wide">
+    <div class="gc-table-layout gc-table-layout-2 gc-borderless docs-layout">
+      <nav class="docs-nav" aria-label="Documentation">
+        <p class="docs-brand"><a href="index.html"><img src="../assets/gif/still/globe.gif" alt="" width="32" height="32"> remembering-gc</a></p>
+        <ul class="gc-nav">
+          <li><a href="index.html" aria-current="page">Getting started</a></li>
+          <li><a href="base.html">Base styles</a></li>
+          <li><a href="themes.html">Themes</a></li>
+          <li><a href="layouts.html">Layouts</a></li>
+          <li><a href="marquee.html">Marquee</a></li>
+          <li><a href="effects.html">Blink, New! and rainbows</a></li>
+          <li><a href="dividers.html">Dividers</a></li>
+          <li><a href="boxes.html">Boxes, windows and buttons</a></li>
+          <li><a href="counters.html">Hit counters</a></li>
+          <li><a href="webring.html">Webring and badges</a></li>
+          <li><a href="navigation.html">Menus and bullets</a></li>
+          <li><a href="utilities.html">Utilities</a></li>
+          <li><a href="images.html">Images</a></li>
+          <li><a href="javascript.html">JavaScript add-on</a></li>
+          <li><a href="assets.html">Image sheet</a></li>
+        </ul>
+        <p class="docs-demos">Demos</p>
+        <ul class="gc-nav">
+          <li><a href="../demo/index.html">Dave's Homepage</a></li>
+          <li><a href="../demo/themes.html">All the themes</a></li>
+          <li><a href="../demo/frames.html">Frames layout</a></li>
+        </ul>
+      </nav>
+      <main id="main">
+        <h1>Getting started</h1>
+        <p class="docs-intro">remembering-gc is a CSS framework for making pages that look like
+      1990s GeoCities homepages, built with modern CSS. It works on phones,
+      respects people who turn off motion, and every theme passes WCAG AA
+      contrast. It is in the public domain: use it for anything.</p>
+        <ul class="docs-toc"><li><a href="#add-it-to-a-page">Add it to a page</a></li><li><a href="#your-first-page">Your first page</a></li><li><a href="#the-optional-javascript">The optional JavaScript</a></li><li><a href="#how-it-fits-with-your-own-css">How it fits with your own CSS</a></li><li><a href="#accessibility">Accessibility</a></li><li><a href="#browser-support">Browser support</a></li></ul>
+
+      <section aria-labelledby="add-it-to-a-page">
+      <h2 id="add-it-to-a-page">Add it to a page</h2>
+      <p>Download the <code>dist/</code> and <code>assets/</code> folders and
+          keep them side by side, or load them from a CDN:</p>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/remembering-gc@1/dist/geocities.min.css"&gt;</code></pre>
+      <p>Or install it with npm:</p>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>npm install remembering-gc</code></pre>
+      <p>The stylesheet finds its images in <code>../assets/</code>, relative
+          to itself, so keep the two folders together. In these docs, image
+          paths are written as <code>assets/...</code>; change them to wherever
+          you put the folder.</p>
+      </section>
+
+      <section aria-labelledby="your-first-page">
+      <h2 id="your-first-page">Your first page</h2>
+      <div class="docs-example">
+        <div class="docs-live">
+<div class="gc-theme-area51 gc-center" style="padding: 1rem">
+  <h1 class="gc-rainbow">Welcome to My Homepage!!!</h1>
+  <img src="../assets/gif/under-construction.gif" alt="Under construction">
+  <hr class="gc-hr-rainbow">
+  <p>You are visitor number <span class="gc-counter">004211</span></p>
+</div>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;div class="gc-theme-area51 gc-center" style="padding: 1rem"&gt;
+  &lt;h1 class="gc-rainbow"&gt;Welcome to My Homepage!!!&lt;/h1&gt;
+  &lt;img src="assets/gif/under-construction.gif" alt="Under construction"&gt;
+  &lt;hr class="gc-hr-rainbow"&gt;
+  &lt;p&gt;You are visitor number &lt;span class="gc-counter"&gt;004211&lt;/span&gt;&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+      </div>
+      <p class="docs-note">On a real page, put the theme class on <code>&lt;body&gt;</code>.</p>
+      </section>
+
+      <section aria-labelledby="the-optional-javascript">
+      <h2 id="the-optional-javascript">The optional JavaScript</h2>
+      <p>A few effects need JavaScript: cursor trails, a working hit counter,
+          typing text and others. Pages look right without it. See
+          <a href="javascript.html">JavaScript add-on</a>.</p>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>&lt;script src="dist/geocities.global.js" defer&gt;&lt;/script&gt;</code></pre>
+      </section>
+
+      <section aria-labelledby="how-it-fits-with-your-own-css">
+      <h2 id="how-it-fits-with-your-own-css">How it fits with your own CSS</h2>
+      <p>All of the framework's rules are in <a
+          href="https://developer.mozilla.org/en-US/docs/Web/CSS/@layer">cascade
+          layers</a>, so any CSS of your own wins over it, however specific
+          the framework's selectors are. Every class starts with
+          <code>gc-</code>, and every setting is a custom property starting
+          with <code>--gc-</code>.</p>
+      <p>To load only some parts, use the files in
+          <code>dist/modules/</code>. Components need a theme for their
+          colors, so include <code>themes/classic.css</code> too.</p>
+      </section>
+
+      <section aria-labelledby="accessibility">
+      <h2 id="accessibility">Accessibility</h2>
+      <ul>
+          <li>Every theme passes WCAG AA contrast, checked automatically.</li>
+          <li>With <code>prefers-reduced-motion</code>, nothing moves: marquees
+            stand still, blinking stops and animated GIF dividers become still
+            pictures. For animated images in your own HTML, use the
+            <a href="images.html#motion">picture pattern</a>.</li>
+          <li>Nothing flashes more than three times a second.</li>
+          <li>With <code>prefers-contrast: more</code>, tiled backgrounds are
+            dropped.</li>
+          <li>Every link, button and field shows where the keyboard focus
+            is.</li>
+        </ul>
+        <p>Your part: give images alt text (empty, <code>alt=""</code>, for
+          decoration), and keep text inside <code>gc-page</code> on themes
+          with busy backgrounds.</p>
+      </section>
+
+      <section aria-labelledby="browser-support">
+      <h2 id="browser-support">Browser support</h2>
+      <p>The last two versions of Chrome, Edge, Firefox and Safari, on
+          desktop and mobile. Older browsers that do not support cascade layers
+          are not supported.</p>
+      </section>
+        <p class="docs-footer gc-size-2">remembering-gc is in the public domain. This page is
+          generated from <code>docs/src/pages.mjs</code> by <code>npm run docs</code>.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

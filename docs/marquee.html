@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marquee - remembering-gc</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="gc-theme-white">
+  <a class="docs-skip" href="#main">Skip to the content</a>
+  <div class="gc-page gc-page-wide">
+    <div class="gc-table-layout gc-table-layout-2 gc-borderless docs-layout">
+      <nav class="docs-nav" aria-label="Documentation">
+        <p class="docs-brand"><a href="index.html"><img src="../assets/gif/still/globe.gif" alt="" width="32" height="32"> remembering-gc</a></p>
+        <ul class="gc-nav">
+          <li><a href="index.html">Getting started</a></li>
+          <li><a href="base.html">Base styles</a></li>
+          <li><a href="themes.html">Themes</a></li>
+          <li><a href="layouts.html">Layouts</a></li>
+          <li><a href="marquee.html" aria-current="page">Marquee</a></li>
+          <li><a href="effects.html">Blink, New! and rainbows</a></li>
+          <li><a href="dividers.html">Dividers</a></li>
+          <li><a href="boxes.html">Boxes, windows and buttons</a></li>
+          <li><a href="counters.html">Hit counters</a></li>
+          <li><a href="webring.html">Webring and badges</a></li>
+          <li><a href="navigation.html">Menus and bullets</a></li>
+          <li><a href="utilities.html">Utilities</a></li>
+          <li><a href="images.html">Images</a></li>
+          <li><a href="javascript.html">JavaScript add-on</a></li>
+          <li><a href="assets.html">Image sheet</a></li>
+        </ul>
+        <p class="docs-demos">Demos</p>
+        <ul class="gc-nav">
+          <li><a href="../demo/index.html">Dave's Homepage</a></li>
+          <li><a href="../demo/themes.html">All the themes</a></li>
+          <li><a href="../demo/frames.html">Frames layout</a></li>
+        </ul>
+      </nav>
+      <main id="main">
+        <h1>Marquee</h1>
+        <p class="docs-intro">Scrolling text, the CSS replacement for <code>&lt;marquee&gt;</code>.
+      Put the text in a child element. Hovering or focusing the marquee
+      pauses it; add <code>tabindex="0"</code> so keyboard users can pause it
+      too. With reduced motion the text stands still and wraps.</p>
+
+
+      <section aria-labelledby="examples">
+      <h2 id="examples">Examples</h2>
+      <div class="docs-example">
+        <div class="docs-live">
+<div class="gc-marquee" tabindex="0"><span>Welcome to my homepage!</span></div>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;div class="gc-marquee" tabindex="0"&gt;&lt;span&gt;Welcome to my homepage!&lt;/span&gt;&lt;/div&gt;</code></pre>
+      </div>
+      <div class="docs-example">
+        <div class="docs-live">
+<div class="gc-marquee gc-marquee-alternate" tabindex="0"><b>&lt;&lt; Bouncing! &gt;&gt;</b></div>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;div class="gc-marquee gc-marquee-alternate" tabindex="0"&gt;&lt;b&gt;&amp;lt;&amp;lt; Bouncing! &amp;gt;&amp;gt;&lt;/b&gt;&lt;/div&gt;</code></pre>
+      </div>
+      <div class="docs-example">
+        <div class="docs-live">
+<div class="gc-marquee gc-marquee-up gc-box-inset" tabindex="0" style="--gc-marquee-height: 5em">
+  <div><p>News: added cat pictures!</p><p>New links page.</p></div>
+</div>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;div class="gc-marquee gc-marquee-up gc-box-inset" tabindex="0" style="--gc-marquee-height: 5em"&gt;
+  &lt;div&gt;&lt;p&gt;News: added cat pictures!&lt;/p&gt;&lt;p&gt;New links page.&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+      </div>
+      </section>
+
+      <section aria-labelledby="classes">
+      <h2 id="classes">Classes</h2>
+      <section class="gc-table-scroll" tabindex="0" aria-label="Classes: class reference">
+        <table class="docs-table">
+          <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+          <tr><td><code>gc-marquee</code></td><td>Scrolls right to left</td></tr>
+          <tr><td><code>gc-marquee-right</code></td><td>Scrolls left to right</td></tr>
+          <tr><td><code>gc-marquee-alternate</code></td><td>Bounces between the edges</td></tr>
+          <tr><td><code>gc-marquee-up, gc-marquee-down</code></td><td>Scrolls vertically through a box</td></tr>
+          <tr><td><code>gc-marquee-slow, gc-marquee-fast</code></td><td>Speed</td></tr>
+          <tr><td><code>--gc-marquee-duration</code></td><td>Time for one pass (12s)</td></tr>
+          <tr><td><code>--gc-marquee-height</code></td><td>Height of a vertical marquee (8em)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      </section>
+        <p class="docs-footer gc-size-2">remembering-gc is in the public domain. This page is
+          generated from <code>docs/src/pages.mjs</code> by <code>npm run docs</code>.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

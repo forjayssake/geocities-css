@@ -1,5 +1,8 @@
 # geocities-css: framework plan
 
+> All seven milestones are done; version 1.0.0 is ready to publish. See
+> [CHANGELOG.md](CHANGELOG.md).
+
 ## Goals
 
 1. Let anyone make a page that looks like a 1996–2001 GeoCities homepage by

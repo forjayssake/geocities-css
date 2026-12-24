@@ -7,8 +7,8 @@ GeoCities in the late 1990s: tiled backgrounds, rainbow dividers,
 It uses modern CSS, so pages built with it work on current browsers and
 devices, including phones.
 
-> **Status:** early development. Everything in the plan works; polish,
-> docs and the 1.0 release are next. See [PLAN.md](PLAN.md).
+Read the [documentation](docs/index.html), or see it in action on
+[Dave's Homepage](demo/index.html).
 
 ## Quick start
 
@@ -58,10 +58,14 @@ with any theme.
 
 See [demo/frames.html](demo/frames.html) and [demo/layouts.html](demo/layouts.html).
 
-Once released, it will also be on npm as `remembering-gc`:
+Install it from npm, or load it from a CDN:
 
 ```sh
 npm install remembering-gc
+```
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remembering-gc@1/dist/geocities.min.css">
 ```
 
 ## JavaScript add-on (optional)
@@ -93,7 +97,7 @@ your own disk), or import `dist/geocities.js` as an ES module. Each feature
 is also on its own in `dist/js/`. Add `data-gc-manual` to `<html>` to stop
 it running by itself, then call `init()` when you are ready.
 
-## Features (planned)
+## Features
 
 - Classic 90s defaults: serif text, blue and purple links, beveled buttons
 - Themes inspired by the GeoCities "neighborhoods"
@@ -106,12 +110,19 @@ it running by itself, then call `init()` when you are ready.
 
 ```sh
 npm install
-npm run check   # lint, check theme contrast, test, then build
+npm run check   # lint, contrast, unit tests, build, docs, HTML validation
 npm test        # test the JavaScript add-on
+npm run test:browser  # accessibility and screenshot tests (needs podman or docker)
+npm run docs    # regenerate docs/ from docs/src/pages.mjs
 npm run lint    # check the CSS in src/
 npm run build   # write dist/ from src/
 npm run assets  # redraw every image in assets/ (needs Python 3 and Pillow)
 ```
+
+The browser tests run in the official Playwright container, so screenshots
+match on any machine. After an intended visual change, run
+`npm run test:browser -- --update-snapshots` and look at the new pictures
+before committing them.
 
 Open [demo/index.html](demo/index.html) in a browser to see the result, and
 [demo/components.html](demo/components.html) for every component,

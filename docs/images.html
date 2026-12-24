@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Images - remembering-gc</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="gc-theme-white">
+  <a class="docs-skip" href="#main">Skip to the content</a>
+  <div class="gc-page gc-page-wide">
+    <div class="gc-table-layout gc-table-layout-2 gc-borderless docs-layout">
+      <nav class="docs-nav" aria-label="Documentation">
+        <p class="docs-brand"><a href="index.html"><img src="../assets/gif/still/globe.gif" alt="" width="32" height="32"> remembering-gc</a></p>
+        <ul class="gc-nav">
+          <li><a href="index.html">Getting started</a></li>
+          <li><a href="base.html">Base styles</a></li>
+          <li><a href="themes.html">Themes</a></li>
+          <li><a href="layouts.html">Layouts</a></li>
+          <li><a href="marquee.html">Marquee</a></li>
+          <li><a href="effects.html">Blink, New! and rainbows</a></li>
+          <li><a href="dividers.html">Dividers</a></li>
+          <li><a href="boxes.html">Boxes, windows and buttons</a></li>
+          <li><a href="counters.html">Hit counters</a></li>
+          <li><a href="webring.html">Webring and badges</a></li>
+          <li><a href="navigation.html">Menus and bullets</a></li>
+          <li><a href="utilities.html">Utilities</a></li>
+          <li><a href="images.html" aria-current="page">Images</a></li>
+          <li><a href="javascript.html">JavaScript add-on</a></li>
+          <li><a href="assets.html">Image sheet</a></li>
+        </ul>
+        <p class="docs-demos">Demos</p>
+        <ul class="gc-nav">
+          <li><a href="../demo/index.html">Dave's Homepage</a></li>
+          <li><a href="../demo/themes.html">All the themes</a></li>
+          <li><a href="../demo/frames.html">Frames layout</a></li>
+        </ul>
+      </nav>
+      <main id="main">
+        <h1>Images</h1>
+        <p class="docs-intro">More than forty GIFs drawn for this project and in the public
+      domain: animations, tiled backgrounds, badges, bullets and awards. See
+      them all on the <a href="assets.html">image sheet</a>.</p>
+
+
+      <section aria-labelledby="using-them">
+      <h2 id="using-them">Using them</h2>
+      <div class="docs-example">
+        <div class="docs-live">
+<img src="../assets/gif/globe.gif" alt="" width="32" height="32">
+<img src="../assets/gif/email.gif" alt="E-mail me" width="26" height="18">
+<img class="gc-pixelated" src="../assets/gif/ufo.gif" alt="Flying saucer" width="64" height="40">
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;img src="assets/gif/globe.gif" alt="" width="32" height="32"&gt;
+&lt;img src="assets/gif/email.gif" alt="E-mail me" width="26" height="18"&gt;
+&lt;img class="gc-pixelated" src="assets/gif/ufo.gif" alt="Flying saucer" width="64" height="40"&gt;</code></pre>
+      </div>
+      <p class="docs-note"><code>gc-pixelated</code> keeps an image sharp at double size.</p>
+      <p><code>assets/manifest.json</code> lists every image with its size and
+          suggested alt text. Use <code>alt=""</code> when an image is only
+          decoration.</p>
+      </section>
+
+      <section aria-labelledby="respecting-reduced-motion">
+      <h2 id="respecting-reduced-motion">Respecting reduced motion</h2>
+      <p id="motion">Every animated GIF has a still version in a
+          <code>still/</code> folder next to it. Use <code>&lt;picture&gt;</code>
+          to show it to people who turn off motion:</p>
+      <div class="docs-example">
+        <div class="docs-live">
+<picture>
+  <source srcset="../assets/gif/still/email.gif" media="(prefers-reduced-motion: reduce)">
+  <img src="../assets/gif/email.gif" alt="E-mail me" width="26" height="18">
+</picture>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;picture&gt;
+  &lt;source srcset="assets/gif/still/email.gif" media="(prefers-reduced-motion: reduce)"&gt;
+  &lt;img src="assets/gif/email.gif" alt="E-mail me" width="26" height="18"&gt;
+&lt;/picture&gt;</code></pre>
+      </div>
+      </section>
+        <p class="docs-footer gc-size-2">remembering-gc is in the public domain. This page is
+          generated from <code>docs/src/pages.mjs</code> by <code>npm run docs</code>.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

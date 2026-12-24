@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Webring and badges - remembering-gc</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="gc-theme-white">
+  <a class="docs-skip" href="#main">Skip to the content</a>
+  <div class="gc-page gc-page-wide">
+    <div class="gc-table-layout gc-table-layout-2 gc-borderless docs-layout">
+      <nav class="docs-nav" aria-label="Documentation">
+        <p class="docs-brand"><a href="index.html"><img src="../assets/gif/still/globe.gif" alt="" width="32" height="32"> remembering-gc</a></p>
+        <ul class="gc-nav">
+          <li><a href="index.html">Getting started</a></li>
+          <li><a href="base.html">Base styles</a></li>
+          <li><a href="themes.html">Themes</a></li>
+          <li><a href="layouts.html">Layouts</a></li>
+          <li><a href="marquee.html">Marquee</a></li>
+          <li><a href="effects.html">Blink, New! and rainbows</a></li>
+          <li><a href="dividers.html">Dividers</a></li>
+          <li><a href="boxes.html">Boxes, windows and buttons</a></li>
+          <li><a href="counters.html">Hit counters</a></li>
+          <li><a href="webring.html" aria-current="page">Webring and badges</a></li>
+          <li><a href="navigation.html">Menus and bullets</a></li>
+          <li><a href="utilities.html">Utilities</a></li>
+          <li><a href="images.html">Images</a></li>
+          <li><a href="javascript.html">JavaScript add-on</a></li>
+          <li><a href="assets.html">Image sheet</a></li>
+        </ul>
+        <p class="docs-demos">Demos</p>
+        <ul class="gc-nav">
+          <li><a href="../demo/index.html">Dave's Homepage</a></li>
+          <li><a href="../demo/themes.html">All the themes</a></li>
+          <li><a href="../demo/frames.html">Frames layout</a></li>
+        </ul>
+      </nav>
+      <main id="main">
+        <h1>Webring and badges</h1>
+        <p class="docs-intro">The things at the bottom of every homepage.</p>
+        <ul class="docs-toc"><li><a href="#webring">Webring</a></li><li><a href="#section-88x31-badges">88x31 badges</a></li><li><a href="#under-construction">Under construction</a></li></ul>
+
+      <section aria-labelledby="webring">
+      <h2 id="webring">Webring</h2>
+      <div class="docs-example">
+        <div class="docs-live">
+<nav class="gc-webring" aria-label="Cat Lovers webring">
+  <p class="gc-webring-title">This site is a member of the <a href="#">Cat Lovers Webring</a></p>
+  <ul class="gc-webring-links">
+    <li><a href="#" rel="prev">&lt;&lt; Prev</a></li>
+    <li><a href="#">Random</a></li>
+    <li><a href="#" rel="next">Next &gt;&gt;</a></li>
+  </ul>
+</nav>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;nav class="gc-webring" aria-label="Cat Lovers webring"&gt;
+  &lt;p class="gc-webring-title"&gt;This site is a member of the &lt;a href="#"&gt;Cat Lovers Webring&lt;/a&gt;&lt;/p&gt;
+  &lt;ul class="gc-webring-links"&gt;
+    &lt;li&gt;&lt;a href="#" rel="prev"&gt;&amp;lt;&amp;lt; Prev&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#"&gt;Random&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#" rel="next"&gt;Next &amp;gt;&amp;gt;&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;</code></pre>
+      </div>
+      <p class="docs-note">For a working "Random" link, see the <a
+          href="javascript.html#webring">JavaScript add-on</a>.</p>
+      </section>
+
+      <section aria-labelledby="section-88x31-badges">
+      <h2 id="section-88x31-badges">88x31 badges</h2>
+      <p>Use the image badges in <code>assets/img/</code>, or make text
+          badges with CSS. Text badges grow when text is zoomed.</p>
+      <div class="docs-example">
+        <div class="docs-live">
+<ul class="gc-badges">
+  <li><img class="gc-badge" src="../assets/img/badge-notepad.gif" alt="Made with Notepad"></li>
+  <li><img class="gc-badge" src="../assets/img/badge-any-browser.gif" alt="Best viewed with any browser"></li>
+  <li><a class="gc-badge gc-badge-navy" href="#">Best viewed<br>at 800x600</a></li>
+  <li><a class="gc-badge gc-badge-gold" href="#">Cool Site<br>of the Day</a></li>
+</ul>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;ul class="gc-badges"&gt;
+  &lt;li&gt;&lt;img class="gc-badge" src="assets/img/badge-notepad.gif" alt="Made with Notepad"&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;img class="gc-badge" src="assets/img/badge-any-browser.gif" alt="Best viewed with any browser"&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a class="gc-badge gc-badge-navy" href="#"&gt;Best viewed&lt;br&gt;at 800x600&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a class="gc-badge gc-badge-gold" href="#"&gt;Cool Site&lt;br&gt;of the Day&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+      </div>
+      <section class="gc-table-scroll" tabindex="0" aria-label="88x31 badges: class reference">
+        <table class="docs-table">
+          <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+          <tr><td><code>gc-badge</code></td><td>An 88x31 badge: an image, or a link or span with text</td></tr>
+          <tr><td><code>gc-badge-navy, gc-badge-black, gc-badge-gold, gc-badge-red</code></td><td>Text badge colors</td></tr>
+          <tr><td><code>gc-badges</code></td><td>A wrapping row of badges, usually on a &lt;ul&gt;</td></tr>
+          </tbody>
+        </table>
+      </section>
+      </section>
+
+      <section aria-labelledby="under-construction">
+      <h2 id="under-construction">Under construction</h2>
+      <div class="docs-example">
+        <div class="docs-live">
+<div class="gc-construction">
+  <img src="../assets/gif/still/construction-worker.gif" alt="" width="32" height="32">
+  <p>This page is under construction!</p>
+</div>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;div class="gc-construction"&gt;
+  &lt;img src="assets/gif/still/construction-worker.gif" alt="" width="32" height="32"&gt;
+  &lt;p&gt;This page is under construction!&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+      </div>
+      </section>
+        <p class="docs-footer gc-size-2">remembering-gc is in the public domain. This page is
+          generated from <code>docs/src/pages.mjs</code> by <code>npm run docs</code>.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Base styles - remembering-gc</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="gc-theme-white">
+  <a class="docs-skip" href="#main">Skip to the content</a>
+  <div class="gc-page gc-page-wide">
+    <div class="gc-table-layout gc-table-layout-2 gc-borderless docs-layout">
+      <nav class="docs-nav" aria-label="Documentation">
+        <p class="docs-brand"><a href="index.html"><img src="../assets/gif/still/globe.gif" alt="" width="32" height="32"> remembering-gc</a></p>
+        <ul class="gc-nav">
+          <li><a href="index.html">Getting started</a></li>
+          <li><a href="base.html" aria-current="page">Base styles</a></li>
+          <li><a href="themes.html">Themes</a></li>
+          <li><a href="layouts.html">Layouts</a></li>
+          <li><a href="marquee.html">Marquee</a></li>
+          <li><a href="effects.html">Blink, New! and rainbows</a></li>
+          <li><a href="dividers.html">Dividers</a></li>
+          <li><a href="boxes.html">Boxes, windows and buttons</a></li>
+          <li><a href="counters.html">Hit counters</a></li>
+          <li><a href="webring.html">Webring and badges</a></li>
+          <li><a href="navigation.html">Menus and bullets</a></li>
+          <li><a href="utilities.html">Utilities</a></li>
+          <li><a href="images.html">Images</a></li>
+          <li><a href="javascript.html">JavaScript add-on</a></li>
+          <li><a href="assets.html">Image sheet</a></li>
+        </ul>
+        <p class="docs-demos">Demos</p>
+        <ul class="gc-nav">
+          <li><a href="../demo/index.html">Dave's Homepage</a></li>
+          <li><a href="../demo/themes.html">All the themes</a></li>
+          <li><a href="../demo/frames.html">Frames layout</a></li>
+        </ul>
+      </nav>
+      <main id="main">
+        <h1>Base styles</h1>
+        <p class="docs-intro">With the stylesheet loaded, plain HTML already looks like a 1990s
+      page: serif text, blue and purple links, engraved rules, beveled
+      tables and Windows 95 buttons. No classes needed.</p>
+        <ul class="docs-toc"><li><a href="#text-and-links">Text and links</a></li><li><a href="#tables">Tables</a></li><li><a href="#forms">Forms</a></li></ul>
+
+      <section aria-labelledby="text-and-links">
+      <h2 id="text-and-links">Text and links</h2>
+      <div class="docs-example">
+        <div class="docs-live">
+<h2>A heading</h2>
+<p>Body text in Times New Roman, with <a href="#">a link</a>,
+  <b>bold</b>, <i>italic</i>, <mark>highlighted</mark> and <code>typewriter</code> text.</p>
+<hr>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;h2&gt;A heading&lt;/h2&gt;
+&lt;p&gt;Body text in Times New Roman, with &lt;a href="#"&gt;a link&lt;/a&gt;,
+  &lt;b&gt;bold&lt;/b&gt;, &lt;i&gt;italic&lt;/i&gt;, &lt;mark&gt;highlighted&lt;/mark&gt; and &lt;code&gt;typewriter&lt;/code&gt; text.&lt;/p&gt;
+&lt;hr&gt;</code></pre>
+      </div>
+      </section>
+
+      <section aria-labelledby="tables">
+      <h2 id="tables">Tables</h2>
+      <p>Tables look like <code>&lt;table border="1"&gt;</code>. Wrap a wide
+          table in <code>gc-table-scroll</code> so it scrolls sideways on
+          phones instead of stretching the page. Make the wrapper a named
+          <code>&lt;section&gt;</code> with <code>tabindex="0"</code>, so
+          keyboard users can scroll it too.</p>
+      <div class="docs-example">
+        <div class="docs-live">
+<section class="gc-table-scroll" tabindex="0" aria-label="Cool sites">
+  <table>
+    <caption>Cool Sites</caption>
+    <thead><tr><th>Site</th><th>Rating</th></tr></thead>
+    <tbody><tr><td><a href="#">The Cat Page</a></td><td>5 stars</td></tr></tbody>
+  </table>
+</section>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;section class="gc-table-scroll" tabindex="0" aria-label="Cool sites"&gt;
+  &lt;table&gt;
+    &lt;caption&gt;Cool Sites&lt;/caption&gt;
+    &lt;thead&gt;&lt;tr&gt;&lt;th&gt;Site&lt;/th&gt;&lt;th&gt;Rating&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+    &lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="#"&gt;The Cat Page&lt;/a&gt;&lt;/td&gt;&lt;td&gt;5 stars&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;
+  &lt;/table&gt;
+&lt;/section&gt;</code></pre>
+      </div>
+      </section>
+
+      <section aria-labelledby="forms">
+      <h2 id="forms">Forms</h2>
+      <div class="docs-example">
+        <div class="docs-live">
+<form onsubmit="return false">
+  <p><label for="ex-name">Name:</label><br>
+    <input id="ex-name" type="text"></p>
+  <p><label><input type="checkbox" checked> Sign me up</label></p>
+  <p><button type="submit">Submit</button> <button type="button" disabled>Disabled</button></p>
+</form>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;form onsubmit="return false"&gt;
+  &lt;p&gt;&lt;label for="ex-name"&gt;Name:&lt;/label&gt;&lt;br&gt;
+    &lt;input id="ex-name" type="text"&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;label&gt;&lt;input type="checkbox" checked&gt; Sign me up&lt;/label&gt;&lt;/p&gt;
+  &lt;p&gt;&lt;button type="submit"&gt;Submit&lt;/button&gt; &lt;button type="button" disabled&gt;Disabled&lt;/button&gt;&lt;/p&gt;
+&lt;/form&gt;</code></pre>
+      </div>
+      </section>
+        <p class="docs-footer gc-size-2">remembering-gc is in the public domain. This page is
+          generated from <code>docs/src/pages.mjs</code> by <code>npm run docs</code>.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

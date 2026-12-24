@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript add-on - remembering-gc</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="gc-theme-white">
+  <a class="docs-skip" href="#main">Skip to the content</a>
+  <div class="gc-page gc-page-wide">
+    <div class="gc-table-layout gc-table-layout-2 gc-borderless docs-layout">
+      <nav class="docs-nav" aria-label="Documentation">
+        <p class="docs-brand"><a href="index.html"><img src="../assets/gif/still/globe.gif" alt="" width="32" height="32"> remembering-gc</a></p>
+        <ul class="gc-nav">
+          <li><a href="index.html">Getting started</a></li>
+          <li><a href="base.html">Base styles</a></li>
+          <li><a href="themes.html">Themes</a></li>
+          <li><a href="layouts.html">Layouts</a></li>
+          <li><a href="marquee.html">Marquee</a></li>
+          <li><a href="effects.html">Blink, New! and rainbows</a></li>
+          <li><a href="dividers.html">Dividers</a></li>
+          <li><a href="boxes.html">Boxes, windows and buttons</a></li>
+          <li><a href="counters.html">Hit counters</a></li>
+          <li><a href="webring.html">Webring and badges</a></li>
+          <li><a href="navigation.html">Menus and bullets</a></li>
+          <li><a href="utilities.html">Utilities</a></li>
+          <li><a href="images.html">Images</a></li>
+          <li><a href="javascript.html" aria-current="page">JavaScript add-on</a></li>
+          <li><a href="assets.html">Image sheet</a></li>
+        </ul>
+        <p class="docs-demos">Demos</p>
+        <ul class="gc-nav">
+          <li><a href="../demo/index.html">Dave's Homepage</a></li>
+          <li><a href="../demo/themes.html">All the themes</a></li>
+          <li><a href="../demo/frames.html">Frames layout</a></li>
+        </ul>
+      </nav>
+      <main id="main">
+        <h1>JavaScript add-on</h1>
+        <p class="docs-intro">Optional. Pages look right without it. Each feature runs only where
+      you ask for it with a <code>data-gc-*</code> attribute. Moving effects do
+      nothing for people who turn off motion.</p>
+        <ul class="docs-toc"><li><a href="#adding-it">Adding it</a></li><li><a href="#cursor-trail">Cursor trail</a></li><li><a href="#hit-counter">Hit counter</a></li><li><a href="#typewriter">Typewriter</a></li><li><a href="#scrolling-tab-title">Scrolling tab title</a></li><li><a href="#random-webring-link">Random webring link</a></li><li><a href="#greeting-and-last-updated">Greeting and last updated</a></li></ul>
+
+      <section aria-labelledby="adding-it">
+      <h2 id="adding-it">Adding it</h2>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>&lt;script src="dist/geocities.global.js" defer&gt;&lt;/script&gt;</code></pre>
+      <p>That classic script works everywhere, including pages opened from
+          your own disk. On a server you can use the ES module instead:</p>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>&lt;script type="module" src="dist/geocities.js"&gt;&lt;/script&gt;</code></pre>
+      <p>Each feature is also in <code>dist/js/</code> on its own. To start
+          it yourself, add <code>data-gc-manual</code> to
+          <code>&lt;html&gt;</code> and call <code>init()</code>:</p>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>import { init } from "remembering-gc/js";
+init(document.querySelector("#new-content"));</code></pre>
+      </section>
+
+      <section aria-labelledby="cursor-trail">
+      <h2 id="cursor-trail">Cursor trail</h2>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>&lt;body data-gc-trail="sparkle"&gt;   &lt;!-- or "star" or "heart" --&gt;</code></pre>
+      <p>Follows a mouse only, never touch or pen. The shapes never block
+          clicks.</p>
+      </section>
+
+      <section aria-labelledby="hit-counter">
+      <h2 id="hit-counter">Hit counter</h2>
+      <p id="counter">Counts visits to the page in this browser, once per
+          session. The digits match the length of the text already there.</p>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>&lt;span class="gc-counter" data-gc-counter&gt;000000&lt;/span&gt;</code></pre>
+      <p>For a real count, point it at your own server. It accepts a bare
+          number, or JSON with a <code>count</code> field. If the request
+          fails, the number in the HTML stays.</p>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>&lt;span class="gc-counter" data-gc-counter
+  data-gc-counter-url="/api/hits"&gt;000000&lt;/span&gt;</code></pre>
+      <section class="gc-table-scroll" tabindex="0" aria-label="Hit counter: attribute reference">
+        <table class="docs-table">
+          <thead><tr><th scope="col">Attribute</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+          <tr><td><code>data-gc-counter</code></td><td>Turns it on; a value shares one count between pages</td></tr>
+          <tr><td><code>data-gc-digits</code></td><td>Number of digits</td></tr>
+          <tr><td><code>data-gc-counter-url</code></td><td>Show a count from this URL instead</td></tr>
+          </tbody>
+        </table>
+      </section>
+      </section>
+
+      <section aria-labelledby="typewriter">
+      <h2 id="typewriter">Typewriter</h2>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>&lt;p data-gc-typewriter data-gc-speed="80"&gt;Welcome to my homepage!&lt;/p&gt;</code></pre>
+      <p>Screen readers get the whole text at once. Add
+          <code>data-gc-loop</code> to type it again after a pause. Plain text
+          only.</p>
+      </section>
+
+      <section aria-labelledby="scrolling-tab-title">
+      <h2 id="scrolling-tab-title">Scrolling tab title</h2>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>&lt;body data-gc-status="Welcome to Dave's Homepage!"&gt;</code></pre>
+      <p>Scrolls the message through the browser tab's title, the modern
+          stand-in for the old status bar. The real title comes back when the
+          visitor leaves.</p>
+      </section>
+
+      <section aria-labelledby="random-webring-link">
+      <h2 id="random-webring-link">Random webring link</h2>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>&lt;a href="ring.html" data-gc-webring-random="#ring-sites"&gt;Random&lt;/a&gt;
+&lt;ul id="ring-sites"&gt;
+  &lt;li&gt;&lt;a href="https://cats.example/"&gt;Cats&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://ufo.example/"&gt;UFOs&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+      <p id="webring">Goes to a random site from the list, never the current
+          page. Or list the addresses in <code>data-gc-sites</code>, separated
+          by spaces.</p>
+      </section>
+
+      <section aria-labelledby="greeting-and-last-updated">
+      <h2 id="greeting-and-last-updated">Greeting and last updated</h2>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>&lt;p data-gc-greeting="{greeting}, visitor! Visit number {visits}."&gt;Hello!&lt;/p&gt;
+&lt;p data-gc-updated&gt;Last updated: 1998&lt;/p&gt;</code></pre>
+      <p><code>{greeting}</code> is "Good morning", "Good afternoon" or "Good
+          evening". The date comes from the server's Last-Modified header.</p>
+      </section>
+        <p class="docs-footer gc-size-2">remembering-gc is in the public domain. This page is
+          generated from <code>docs/src/pages.mjs</code> by <code>npm run docs</code>.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

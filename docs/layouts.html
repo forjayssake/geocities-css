@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layouts - remembering-gc</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="gc-theme-white">
+  <a class="docs-skip" href="#main">Skip to the content</a>
+  <div class="gc-page gc-page-wide">
+    <div class="gc-table-layout gc-table-layout-2 gc-borderless docs-layout">
+      <nav class="docs-nav" aria-label="Documentation">
+        <p class="docs-brand"><a href="index.html"><img src="../assets/gif/still/globe.gif" alt="" width="32" height="32"> remembering-gc</a></p>
+        <ul class="gc-nav">
+          <li><a href="index.html">Getting started</a></li>
+          <li><a href="base.html">Base styles</a></li>
+          <li><a href="themes.html">Themes</a></li>
+          <li><a href="layouts.html" aria-current="page">Layouts</a></li>
+          <li><a href="marquee.html">Marquee</a></li>
+          <li><a href="effects.html">Blink, New! and rainbows</a></li>
+          <li><a href="dividers.html">Dividers</a></li>
+          <li><a href="boxes.html">Boxes, windows and buttons</a></li>
+          <li><a href="counters.html">Hit counters</a></li>
+          <li><a href="webring.html">Webring and badges</a></li>
+          <li><a href="navigation.html">Menus and bullets</a></li>
+          <li><a href="utilities.html">Utilities</a></li>
+          <li><a href="images.html">Images</a></li>
+          <li><a href="javascript.html">JavaScript add-on</a></li>
+          <li><a href="assets.html">Image sheet</a></li>
+        </ul>
+        <p class="docs-demos">Demos</p>
+        <ul class="gc-nav">
+          <li><a href="../demo/index.html">Dave's Homepage</a></li>
+          <li><a href="../demo/themes.html">All the themes</a></li>
+          <li><a href="../demo/frames.html">Frames layout</a></li>
+        </ul>
+      </nav>
+      <main id="main">
+        <h1>Layouts</h1>
+        <p class="docs-intro">Three page layouts. All of them become a single column on phones.</p>
+        <ul class="docs-toc"><li><a href="#page-column">Page column</a></li><li><a href="#frames">Frames</a></li><li><a href="#table-layout">Table layout</a></li></ul>
+
+      <section aria-labelledby="page-column">
+      <h2 id="page-column">Page column</h2>
+      <section class="gc-table-scroll" tabindex="0" aria-label="Page column: class reference">
+        <table class="docs-table">
+          <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+          <tr><td><code>gc-page</code></td><td>A centered column 760px wide, as on an 800x600 monitor</td></tr>
+          <tr><td><code>gc-page-wide</code></td><td>1000px wide, for three-column layouts</td></tr>
+          <tr><td><code>gc-page-left</code></td><td>On the left, as a page without &lt;center&gt; was</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>&lt;body class="gc-theme-classic"&gt;
+  &lt;main class="gc-page"&gt;...&lt;/main&gt;
+&lt;/body&gt;</code></pre>
+      </section>
+
+      <section aria-labelledby="frames">
+      <h2 id="frames">Frames</h2>
+      <p>A frameset look-alike. On wide screens each frame fills the window
+          and scrolls on its own; on phones they stack. See the <a
+          href="../demo/frames.html">frames demo</a>.</p>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>&lt;body class="gc-frames gc-frames-top"&gt;
+  &lt;header class="gc-frame-top"&gt;Banner&lt;/header&gt;
+  &lt;nav class="gc-frame-nav"&gt;Links&lt;/nav&gt;
+  &lt;main class="gc-frame-main"&gt;Content&lt;/main&gt;
+&lt;/body&gt;</code></pre>
+      <section class="gc-table-scroll" tabindex="0" aria-label="Frames: class reference">
+        <table class="docs-table">
+          <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+          <tr><td><code>gc-frames</code></td><td>The frameset, on &lt;body&gt; or any element</td></tr>
+          <tr><td><code>gc-frame-nav, gc-frame-main, gc-frame-top</code></td><td>The frames</td></tr>
+          <tr><td><code>gc-frames-top</code></td><td>Adds the banner row</td></tr>
+          <tr><td><code>gc-frames-right</code></td><td>Puts the navigation on the right</td></tr>
+          <tr><td><code>--gc-frame-nav-width</code></td><td>Width of the navigation frame (12rem)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      </section>
+
+      <section aria-labelledby="table-layout">
+      <h2 id="table-layout">Table layout</h2>
+      <p>Looks like a page laid out with <code>&lt;table border="1"&gt;</code>
+          but uses real <code>header</code>, <code>aside</code>,
+          <code>main</code> and <code>footer</code> elements. See the <a
+          href="../demo/layouts.html">table layout demo</a>.</p>
+      <div class="docs-example">
+        <div class="docs-live">
+<div class="gc-table-layout gc-table-layout-3">
+  <header class="gc-cell-wide gc-center">Banner</header>
+  <aside aria-label="Links">Links</aside>
+  <section>Content</section>
+  <aside aria-label="News">News</aside>
+  <footer class="gc-cell-wide gc-center">Footer</footer>
+</div>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;div class="gc-table-layout gc-table-layout-3"&gt;
+  &lt;header class="gc-cell-wide gc-center"&gt;Banner&lt;/header&gt;
+  &lt;aside aria-label="Links"&gt;Links&lt;/aside&gt;
+  &lt;section&gt;Content&lt;/section&gt;
+  &lt;aside aria-label="News"&gt;News&lt;/aside&gt;
+  &lt;footer class="gc-cell-wide gc-center"&gt;Footer&lt;/footer&gt;
+&lt;/div&gt;</code></pre>
+      </div>
+      <section class="gc-table-scroll" tabindex="0" aria-label="Table layout: class reference">
+        <table class="docs-table">
+          <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+          <tr><td><code>gc-table-layout</code></td><td>The grid, one column</td></tr>
+          <tr><td><code>gc-table-layout-2, gc-table-layout-3</code></td><td>Two or three columns</td></tr>
+          <tr><td><code>gc-cell-wide</code></td><td>A cell that spans every column</td></tr>
+          <tr><td><code>gc-borderless</code></td><td>Hides the borders, like border="0"</td></tr>
+          <tr><td><code>--gc-columns</code></td><td>Your own column sizes. Your CSS wins over the framework's, so add your own phone rule too</td></tr>
+          <tr><td><code>--gc-cell-padding, --gc-cell-spacing</code></td><td>Like cellpadding and cellspacing</td></tr>
+          </tbody>
+        </table>
+      </section>
+      </section>
+        <p class="docs-footer gc-size-2">remembering-gc is in the public domain. This page is
+          generated from <code>docs/src/pages.mjs</code> by <code>npm run docs</code>.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

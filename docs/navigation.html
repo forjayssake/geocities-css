@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menus and bullets - remembering-gc</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="gc-theme-white">
+  <a class="docs-skip" href="#main">Skip to the content</a>
+  <div class="gc-page gc-page-wide">
+    <div class="gc-table-layout gc-table-layout-2 gc-borderless docs-layout">
+      <nav class="docs-nav" aria-label="Documentation">
+        <p class="docs-brand"><a href="index.html"><img src="../assets/gif/still/globe.gif" alt="" width="32" height="32"> remembering-gc</a></p>
+        <ul class="gc-nav">
+          <li><a href="index.html">Getting started</a></li>
+          <li><a href="base.html">Base styles</a></li>
+          <li><a href="themes.html">Themes</a></li>
+          <li><a href="layouts.html">Layouts</a></li>
+          <li><a href="marquee.html">Marquee</a></li>
+          <li><a href="effects.html">Blink, New! and rainbows</a></li>
+          <li><a href="dividers.html">Dividers</a></li>
+          <li><a href="boxes.html">Boxes, windows and buttons</a></li>
+          <li><a href="counters.html">Hit counters</a></li>
+          <li><a href="webring.html">Webring and badges</a></li>
+          <li><a href="navigation.html" aria-current="page">Menus and bullets</a></li>
+          <li><a href="utilities.html">Utilities</a></li>
+          <li><a href="images.html">Images</a></li>
+          <li><a href="javascript.html">JavaScript add-on</a></li>
+          <li><a href="assets.html">Image sheet</a></li>
+        </ul>
+        <p class="docs-demos">Demos</p>
+        <ul class="gc-nav">
+          <li><a href="../demo/index.html">Dave's Homepage</a></li>
+          <li><a href="../demo/themes.html">All the themes</a></li>
+          <li><a href="../demo/frames.html">Frames layout</a></li>
+        </ul>
+      </nav>
+      <main id="main">
+        <h1>Menus and bullets</h1>
+        <p class="docs-intro">Menus for sidebars and frames, and picture bullets for lists.</p>
+
+
+      <section aria-labelledby="menus">
+      <h2 id="menus">Menus</h2>
+      <div class="docs-example">
+        <div class="docs-live">
+<ul class="gc-nav gc-nav-buttons" style="max-width: 12rem">
+  <li><a href="#" aria-current="page">Home</a></li>
+  <li><a href="#">My Cats</a></li>
+  <li><a href="#">Guestbook</a></li>
+</ul>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;ul class="gc-nav gc-nav-buttons" style="max-width: 12rem"&gt;
+  &lt;li&gt;&lt;a href="#" aria-current="page"&gt;Home&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="#"&gt;My Cats&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="#"&gt;Guestbook&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+      </div>
+      <p class="docs-note">Mark the current page with <code>aria-current="page"</code>.</p>
+      <section class="gc-table-scroll" tabindex="0" aria-label="Menus: class reference">
+        <table class="docs-table">
+          <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+          <tr><td><code>gc-nav</code></td><td>A vertical list of links</td></tr>
+          <tr><td><code>gc-nav-buttons</code></td><td>Each link as a full-width button</td></tr>
+          </tbody>
+        </table>
+      </section>
+      </section>
+
+      <section aria-labelledby="picture-bullets">
+      <h2 id="picture-bullets">Picture bullets</h2>
+      <div class="docs-example">
+        <div class="docs-live">
+<ul class="gc-bullet-star">
+  <li>Mittens</li>
+  <li>Mr. Whiskers</li>
+</ul>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;ul class="gc-bullet-star"&gt;
+  &lt;li&gt;Mittens&lt;/li&gt;
+  &lt;li&gt;Mr. Whiskers&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+      </div>
+      <section class="gc-table-scroll" tabindex="0" aria-label="Picture bullets: class reference">
+        <table class="docs-table">
+          <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+          <tr><td><code>gc-bullet-red, -blue, -green, -gold, -purple</code></td><td>Shiny ball bullets</td></tr>
+          <tr><td><code>gc-bullet-star, gc-bullet-arrow</code></td><td>Star and arrow bullets</td></tr>
+          </tbody>
+        </table>
+      </section>
+      </section>
+        <p class="docs-footer gc-size-2">remembering-gc is in the public domain. This page is
+          generated from <code>docs/src/pages.mjs</code> by <code>npm run docs</code>.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

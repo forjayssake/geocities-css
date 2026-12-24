@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blink, New! and rainbows - remembering-gc</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="gc-theme-white">
+  <a class="docs-skip" href="#main">Skip to the content</a>
+  <div class="gc-page gc-page-wide">
+    <div class="gc-table-layout gc-table-layout-2 gc-borderless docs-layout">
+      <nav class="docs-nav" aria-label="Documentation">
+        <p class="docs-brand"><a href="index.html"><img src="../assets/gif/still/globe.gif" alt="" width="32" height="32"> remembering-gc</a></p>
+        <ul class="gc-nav">
+          <li><a href="index.html">Getting started</a></li>
+          <li><a href="base.html">Base styles</a></li>
+          <li><a href="themes.html">Themes</a></li>
+          <li><a href="layouts.html">Layouts</a></li>
+          <li><a href="marquee.html">Marquee</a></li>
+          <li><a href="effects.html" aria-current="page">Blink, New! and rainbows</a></li>
+          <li><a href="dividers.html">Dividers</a></li>
+          <li><a href="boxes.html">Boxes, windows and buttons</a></li>
+          <li><a href="counters.html">Hit counters</a></li>
+          <li><a href="webring.html">Webring and badges</a></li>
+          <li><a href="navigation.html">Menus and bullets</a></li>
+          <li><a href="utilities.html">Utilities</a></li>
+          <li><a href="images.html">Images</a></li>
+          <li><a href="javascript.html">JavaScript add-on</a></li>
+          <li><a href="assets.html">Image sheet</a></li>
+        </ul>
+        <p class="docs-demos">Demos</p>
+        <ul class="gc-nav">
+          <li><a href="../demo/index.html">Dave's Homepage</a></li>
+          <li><a href="../demo/themes.html">All the themes</a></li>
+          <li><a href="../demo/frames.html">Frames layout</a></li>
+        </ul>
+      </nav>
+      <main id="main">
+        <h1>Blink, New! and rainbows</h1>
+        <p class="docs-intro">Text effects. All of them stop with reduced motion.</p>
+        <ul class="docs-toc"><li><a href="#blink">Blink</a></li><li><a href="#new">New!</a></li><li><a href="#rainbow-text">Rainbow text</a></li></ul>
+
+      <section aria-labelledby="blink">
+      <h2 id="blink">Blink</h2>
+      <p>The replacement for <code>&lt;blink&gt;</code>. It blinks once a
+          second and fades rather than hides, so screen readers still read
+          it.</p>
+      <div class="docs-example">
+        <div class="docs-live">
+<span class="gc-blink">Hot off the press!</span>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;span class="gc-blink"&gt;Hot off the press!&lt;/span&gt;</code></pre>
+      </div>
+      </section>
+
+      <section aria-labelledby="new">
+      <h2 id="new">New!</h2>
+      <div class="docs-example">
+        <div class="docs-live">
+<a href="#">My cat pictures</a> <span class="gc-new">New!</span>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;a href="#"&gt;My cat pictures&lt;/a&gt; &lt;span class="gc-new"&gt;New!&lt;/span&gt;</code></pre>
+      </div>
+      </section>
+
+      <section aria-labelledby="rainbow-text">
+      <h2 id="rainbow-text">Rainbow text</h2>
+      <p>The colors come from the theme: dark ones on light themes and bright
+          ones on dark themes. In high-contrast modes it becomes plain text.</p>
+      <div class="docs-example">
+        <div class="docs-live">
+<p class="gc-rainbow gc-size-6 gc-bold">Rainbow text</p>
+<p class="gc-rainbow gc-rainbow-animate gc-size-6 gc-bold">Flowing rainbow</p>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;p class="gc-rainbow gc-size-6 gc-bold"&gt;Rainbow text&lt;/p&gt;
+&lt;p class="gc-rainbow gc-rainbow-animate gc-size-6 gc-bold"&gt;Flowing rainbow&lt;/p&gt;</code></pre>
+      </div>
+      <section class="gc-table-scroll" tabindex="0" aria-label="Rainbow text: class reference">
+        <table class="docs-table">
+          <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+          <tr><td><code>gc-rainbow</code></td><td>Rainbow text in the theme's colors</td></tr>
+          <tr><td><code>gc-rainbow-bright</code></td><td>Always the bright colors</td></tr>
+          <tr><td><code>gc-rainbow-animate</code></td><td>Makes the colors flow</td></tr>
+          <tr><td><code>--gc-rainbow-stops, --gc-rainbow-first</code></td><td>Your own list of colors, and its first color</td></tr>
+          </tbody>
+        </table>
+      </section>
+      </section>
+        <p class="docs-footer gc-size-2">remembering-gc is in the public domain. This page is
+          generated from <code>docs/src/pages.mjs</code> by <code>npm run docs</code>.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

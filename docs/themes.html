@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Themes - remembering-gc</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="gc-theme-white">
+  <a class="docs-skip" href="#main">Skip to the content</a>
+  <div class="gc-page gc-page-wide">
+    <div class="gc-table-layout gc-table-layout-2 gc-borderless docs-layout">
+      <nav class="docs-nav" aria-label="Documentation">
+        <p class="docs-brand"><a href="index.html"><img src="../assets/gif/still/globe.gif" alt="" width="32" height="32"> remembering-gc</a></p>
+        <ul class="gc-nav">
+          <li><a href="index.html">Getting started</a></li>
+          <li><a href="base.html">Base styles</a></li>
+          <li><a href="themes.html" aria-current="page">Themes</a></li>
+          <li><a href="layouts.html">Layouts</a></li>
+          <li><a href="marquee.html">Marquee</a></li>
+          <li><a href="effects.html">Blink, New! and rainbows</a></li>
+          <li><a href="dividers.html">Dividers</a></li>
+          <li><a href="boxes.html">Boxes, windows and buttons</a></li>
+          <li><a href="counters.html">Hit counters</a></li>
+          <li><a href="webring.html">Webring and badges</a></li>
+          <li><a href="navigation.html">Menus and bullets</a></li>
+          <li><a href="utilities.html">Utilities</a></li>
+          <li><a href="images.html">Images</a></li>
+          <li><a href="javascript.html">JavaScript add-on</a></li>
+          <li><a href="assets.html">Image sheet</a></li>
+        </ul>
+        <p class="docs-demos">Demos</p>
+        <ul class="gc-nav">
+          <li><a href="../demo/index.html">Dave's Homepage</a></li>
+          <li><a href="../demo/themes.html">All the themes</a></li>
+          <li><a href="../demo/frames.html">Frames layout</a></li>
+        </ul>
+      </nav>
+      <main id="main">
+        <h1>Themes</h1>
+        <p class="docs-intro">Themes are named after the GeoCities neighborhoods. Put a theme
+      class on <code>&lt;body&gt;</code>, or on any element to theme just
+      that part of the page.</p>
+        <ul class="docs-toc"><li><a href="#the-themes">The themes</a></li><li><a href="#backgrounds-on-their-own">Backgrounds on their own</a></li><li><a href="#make-your-own-theme">Make your own theme</a></li></ul>
+
+      <section aria-labelledby="the-themes">
+      <h2 id="the-themes">The themes</h2>
+      <section class="gc-table-scroll" tabindex="0" aria-label="The themes: class reference">
+        <table class="docs-table">
+          <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+          <tr><td><code>gc-theme-classic</code></td><td>Netscape gray, the default</td></tr>
+          <tr><td><code>gc-theme-white</code></td><td>A plain white page</td></tr>
+          <tr><td><code>gc-theme-area51</code></td><td>Science fiction: green terminal text on a starfield</td></tr>
+          <tr><td><code>gc-theme-hollywood</code></td><td>Movies: a red carpet with gold stars</td></tr>
+          <tr><td><code>gc-theme-siliconvalley</code></td><td>Computers: a gray window on a circuit board</td></tr>
+          <tr><td><code>gc-theme-heartland</code></td><td>Family and pets: red gingham around a cream page</td></tr>
+          <tr><td><code>gc-theme-tokyo</code></td><td>Anime: bright pinks and sparkles</td></tr>
+          <tr><td><code>gc-theme-enchantedforest</code></td><td>Children: sky, clouds and Comic Sans</td></tr>
+          <tr><td><code>gc-theme-athens</code></td><td>Education and writing: ink on parchment</td></tr>
+          <tr><td><code>gc-theme-sunsetstrip</code></td><td>Music: black and neon over flames</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <p>See them all side by side on the <a href="../demo/themes.html">themes
+          page</a>.</p>
+      <div class="docs-example">
+        <div class="docs-live">
+<div class="gc-theme-tokyo" style="padding: 1rem">
+  <h3>Tokyo</h3>
+  <p>A themed section with <a href="#">a link</a> and a <button type="button">button</button>.</p>
+</div>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;div class="gc-theme-tokyo" style="padding: 1rem"&gt;
+  &lt;h3&gt;Tokyo&lt;/h3&gt;
+  &lt;p&gt;A themed section with &lt;a href="#"&gt;a link&lt;/a&gt; and a &lt;button type="button"&gt;button&lt;/button&gt;.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+      </div>
+      <p>SiliconValley, Heartland and SunsetStrip have backgrounds too busy to
+          read text on, so they give <code>gc-page</code> a solid backing. On
+          those themes, keep your text inside <code>gc-page</code>.</p>
+      </section>
+
+      <section aria-labelledby="backgrounds-on-their-own">
+      <h2 id="backgrounds-on-their-own">Backgrounds on their own</h2>
+      <p>Use any tiled background with any theme. Choose one that suits the
+          theme's text color.</p>
+      <section class="gc-table-scroll" tabindex="0" aria-label="Backgrounds on their own: class reference">
+        <table class="docs-table">
+          <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+          <tr><td><code>gc-bg-stars, gc-bg-gold-stars, gc-bg-circuit</code></td><td>Dark backgrounds</td></tr>
+          <tr><td><code>gc-bg-gingham, gc-bg-hearts, gc-bg-sparkles, gc-bg-clouds, gc-bg-parchment</code></td><td>Light backgrounds</td></tr>
+          <tr><td><code>gc-bg-flames</code></td><td>Black with rows of flames</td></tr>
+          <tr><td><code>gc-bg-none</code></td><td>No tile</td></tr>
+          <tr><td><code>gc-bg-fixed</code></td><td>Keeps the tile still while the page scrolls</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <div class="docs-example">
+        <div class="docs-live">
+<div class="gc-bg-hearts gc-center" style="padding: 2rem">
+  <span class="gc-panel">Text on a solid panel over the hearts</span>
+</div>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;div class="gc-bg-hearts gc-center" style="padding: 2rem"&gt;
+  &lt;span class="gc-panel"&gt;Text on a solid panel over the hearts&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+      </div>
+      </section>
+
+      <section aria-labelledby="make-your-own-theme">
+      <h2 id="make-your-own-theme">Make your own theme</h2>
+      <p>A theme is a set of custom properties. Set them on your own class,
+          and apply the background, color and font:</p>
+      <pre class="docs-code" tabindex="0" aria-label="Code"><code>.my-theme {
+  --gc-bg: #003;
+  --gc-bg-image: url("assets/img/bg-stars.gif");
+  --gc-text: #fff;
+  --gc-link: #ff0;
+  --gc-link-visited: #fc9;
+
+  background-color: var(--gc-bg);
+  background-image: var(--gc-bg-image);
+  color: var(--gc-text);
+  font-family: var(--gc-font-body);
+}</code></pre>
+      <p>Properties you leave out keep the classic theme's values. Run
+          <code>npm run contrast</code> on the framework's own themes to see how
+          contrast is checked.</p>
+      <section class="gc-table-scroll" tabindex="0" aria-label="Make your own theme: custom property reference">
+        <table class="docs-table">
+          <thead><tr><th scope="col">Custom property</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+          <tr><td><code>--gc-bg, --gc-bg-image</code></td><td>Page color and tile</td></tr>
+          <tr><td><code>--gc-text, --gc-heading</code></td><td>Text and heading colors</td></tr>
+          <tr><td><code>--gc-link, --gc-link-visited, --gc-link-hover, --gc-link-active</code></td><td>Link colors</td></tr>
+          <tr><td><code>--gc-font-body, --gc-font-heading, --gc-font-mono, --gc-font-ui</code></td><td>Fonts; ui is for buttons and title bars</td></tr>
+          <tr><td><code>--gc-face, --gc-face-text</code></td><td>Buttons, boxes and windows</td></tr>
+          <tr><td><code>--gc-field, --gc-field-text</code></td><td>Text fields</td></tr>
+          <tr><td><code>--gc-bevel-light, -highlight, -shadow, -dark</code></td><td>The four colors of every 3D bevel</td></tr>
+          <tr><td><code>--gc-title-bg, --gc-title-text</code></td><td>Window title bars</td></tr>
+          <tr><td><code>--gc-page-bg, --gc-page-text</code></td><td>The gc-page backing (transparent by default)</td></tr>
+          <tr><td><code>--gc-panel-bg, --gc-panel-text</code></td><td>The gc-panel box</td></tr>
+          <tr><td><code>--gc-rainbow-stops, --gc-rainbow-first</code></td><td>Rainbow text colors</td></tr>
+          <tr><td><code>--gc-focus, --gc-accent, --gc-mark</code></td><td>Focus outline, checkbox and highlight colors</td></tr>
+          <tr><td><code>--gc-page-width</code></td><td>Width of gc-page (760px)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      </section>
+        <p class="docs-footer gc-size-2">remembering-gc is in the public domain. This page is
+          generated from <code>docs/src/pages.mjs</code> by <code>npm run docs</code>.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

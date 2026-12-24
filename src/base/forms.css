@@ -52,6 +52,24 @@
     box-shadow: var(--gc-bevel-field-shadow);
   }
 
+  /* Safari draws its own dropdown unless the native look is turned off.
+     The arrow is drawn with two gradients, so it follows the text color. */
+  select {
+    appearance: none;
+    padding-inline-end: 1.75em;
+    background-image: linear-gradient(45deg, transparent 50%, currentcolor 50%),
+      linear-gradient(135deg, currentcolor 50%, transparent 50%);
+    background-position: calc(100% - 0.85em) 55%, calc(100% - 0.55em) 55%;
+    background-size: 0.3em 0.3em;
+    background-repeat: no-repeat;
+  }
+
+  select[multiple],
+  select[size]:not([size="1"]) {
+    padding-inline-end: 0.35em;
+    background-image: none;
+  }
+
   input[type="checkbox"],
   input[type="radio"] {
     width: 1.1em;

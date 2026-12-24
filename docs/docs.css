@@ -1,0 +1,126 @@
+/* Styles for the documentation pages only. Not part of the framework. */
+.docs-layout {
+  --gc-columns: minmax(11rem, 1fr) minmax(0, 4fr);
+}
+
+.docs-nav {
+  align-self: start;
+  position: sticky;
+  top: 0;
+}
+
+.docs-brand {
+  font-weight: bold;
+}
+
+.docs-brand a {
+  text-decoration: none;
+}
+
+.docs-demos {
+  margin-bottom: 0;
+  font-weight: bold;
+}
+
+.docs-intro {
+  font-size: 1.1rem;
+}
+
+.docs-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.docs-example {
+  margin-block: 1rem;
+  border: 1px solid #808080;
+}
+
+.docs-live {
+  padding: 1rem;
+  background: #c0c0c0;
+  color: #000;
+}
+
+.docs-live > :first-child {
+  margin-top: 0;
+}
+
+.docs-live > :last-child {
+  margin-bottom: 0;
+}
+
+.docs-code {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  background: #000080;
+  color: #fff;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  white-space: pre;
+}
+
+.docs-code:focus-visible,
+.gc-table-scroll:focus-visible {
+  outline: 2px dotted #000;
+  outline-offset: 2px;
+}
+
+.docs-example .docs-code {
+  border-top: 1px solid #808080;
+}
+
+pre.docs-code:not(.docs-example *) {
+  margin-block: 1rem;
+}
+
+.docs-note {
+  margin-top: -0.5rem;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.docs-table td:first-child {
+  white-space: nowrap;
+}
+
+.docs-table code {
+  font-size: 0.9em;
+}
+
+.docs-footer {
+  margin-top: 3rem;
+}
+
+/* The skip link is hidden until it gets keyboard focus. */
+.docs-skip {
+  position: absolute;
+  left: 0.5rem;
+  top: -4rem;
+  padding: 0.5rem 1rem;
+  background: #ff0;
+  color: #000;
+}
+
+.docs-skip:focus {
+  top: 0.5rem;
+}
+
+@media (width <= 40em) {
+  /* Our own column sizes beat the framework's phone rule (that is what the
+     layers are for), so go back to one column here. */
+  .docs-layout {
+    --gc-columns: minmax(0, 1fr);
+  }
+
+  .docs-nav {
+    position: static;
+  }
+
+  .docs-table td:first-child {
+    white-space: normal;
+  }
+}

@@ -10,6 +10,11 @@
     margin-inline: auto;
   }
 
+  /* Firefox does not center a legend with text-align. */
+  .gc-center legend {
+    margin-inline: auto;
+  }
+
   .gc-left {
     text-align: left;
   }

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boxes, windows and buttons - remembering-gc</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="gc-theme-white">
+  <a class="docs-skip" href="#main">Skip to the content</a>
+  <div class="gc-page gc-page-wide">
+    <div class="gc-table-layout gc-table-layout-2 gc-borderless docs-layout">
+      <nav class="docs-nav" aria-label="Documentation">
+        <p class="docs-brand"><a href="index.html"><img src="../assets/gif/still/globe.gif" alt="" width="32" height="32"> remembering-gc</a></p>
+        <ul class="gc-nav">
+          <li><a href="index.html">Getting started</a></li>
+          <li><a href="base.html">Base styles</a></li>
+          <li><a href="themes.html">Themes</a></li>
+          <li><a href="layouts.html">Layouts</a></li>
+          <li><a href="marquee.html">Marquee</a></li>
+          <li><a href="effects.html">Blink, New! and rainbows</a></li>
+          <li><a href="dividers.html">Dividers</a></li>
+          <li><a href="boxes.html" aria-current="page">Boxes, windows and buttons</a></li>
+          <li><a href="counters.html">Hit counters</a></li>
+          <li><a href="webring.html">Webring and badges</a></li>
+          <li><a href="navigation.html">Menus and bullets</a></li>
+          <li><a href="utilities.html">Utilities</a></li>
+          <li><a href="images.html">Images</a></li>
+          <li><a href="javascript.html">JavaScript add-on</a></li>
+          <li><a href="assets.html">Image sheet</a></li>
+        </ul>
+        <p class="docs-demos">Demos</p>
+        <ul class="gc-nav">
+          <li><a href="../demo/index.html">Dave's Homepage</a></li>
+          <li><a href="../demo/themes.html">All the themes</a></li>
+          <li><a href="../demo/frames.html">Frames layout</a></li>
+        </ul>
+      </nav>
+      <main id="main">
+        <h1>Boxes, windows and buttons</h1>
+        <p class="docs-intro">Beveled 3D boxes in the theme's colors.</p>
+        <ul class="docs-toc"><li><a href="#boxes">Boxes</a></li><li><a href="#windows">Windows</a></li><li><a href="#link-buttons">Link buttons</a></li><li><a href="#panels">Panels</a></li></ul>
+
+      <section aria-labelledby="boxes">
+      <h2 id="boxes">Boxes</h2>
+      <div class="docs-example">
+        <div class="docs-live">
+<div class="gc-box"><p>A raised panel.</p></div>
+<br>
+<div class="gc-box-inset"><p>A sunken panel.</p></div>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;div class="gc-box"&gt;&lt;p&gt;A raised panel.&lt;/p&gt;&lt;/div&gt;
+&lt;br&gt;
+&lt;div class="gc-box-inset"&gt;&lt;p&gt;A sunken panel.&lt;/p&gt;&lt;/div&gt;</code></pre>
+      </div>
+      </section>
+
+      <section aria-labelledby="windows">
+      <h2 id="windows">Windows</h2>
+      <div class="docs-example">
+        <div class="docs-live">
+<section class="gc-window">
+  <h3 class="gc-window-title">My Links</h3>
+  <div class="gc-window-body"><p>A window with a title bar.</p></div>
+</section>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;section class="gc-window"&gt;
+  &lt;h3 class="gc-window-title"&gt;My Links&lt;/h3&gt;
+  &lt;div class="gc-window-body"&gt;&lt;p&gt;A window with a title bar.&lt;/p&gt;&lt;/div&gt;
+&lt;/section&gt;</code></pre>
+      </div>
+      </section>
+
+      <section aria-labelledby="link-buttons">
+      <h2 id="link-buttons">Link buttons</h2>
+      <p>Buttons already look like this. <code>gc-button</code> does the same
+          for links.</p>
+      <div class="docs-example">
+        <div class="docs-live">
+<a class="gc-button" href="#">Sign my guestbook</a>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;a class="gc-button" href="#"&gt;Sign my guestbook&lt;/a&gt;</code></pre>
+      </div>
+      </section>
+
+      <section aria-labelledby="panels">
+      <h2 id="panels">Panels</h2>
+      <p><code>gc-panel</code> is a solid box, for text over a busy
+          background.</p>
+      <section class="gc-table-scroll" tabindex="0" aria-label="Panels: class reference">
+        <table class="docs-table">
+          <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+          <tr><td><code>gc-box</code></td><td>Raised panel</td></tr>
+          <tr><td><code>gc-box-inset</code></td><td>Sunken panel</td></tr>
+          <tr><td><code>gc-window, gc-window-title, gc-window-body</code></td><td>A window with a title bar</td></tr>
+          <tr><td><code>gc-panel</code></td><td>Solid background in the theme's panel colors</td></tr>
+          <tr><td><code>gc-button</code></td><td>A link that looks like a button</td></tr>
+          </tbody>
+        </table>
+      </section>
+      </section>
+        <p class="docs-footer gc-size-2">remembering-gc is in the public domain. This page is
+          generated from <code>docs/src/pages.mjs</code> by <code>npm run docs</code>.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hit counters - remembering-gc</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="gc-theme-white">
+  <a class="docs-skip" href="#main">Skip to the content</a>
+  <div class="gc-page gc-page-wide">
+    <div class="gc-table-layout gc-table-layout-2 gc-borderless docs-layout">
+      <nav class="docs-nav" aria-label="Documentation">
+        <p class="docs-brand"><a href="index.html"><img src="../assets/gif/still/globe.gif" alt="" width="32" height="32"> remembering-gc</a></p>
+        <ul class="gc-nav">
+          <li><a href="index.html">Getting started</a></li>
+          <li><a href="base.html">Base styles</a></li>
+          <li><a href="themes.html">Themes</a></li>
+          <li><a href="layouts.html">Layouts</a></li>
+          <li><a href="marquee.html">Marquee</a></li>
+          <li><a href="effects.html">Blink, New! and rainbows</a></li>
+          <li><a href="dividers.html">Dividers</a></li>
+          <li><a href="boxes.html">Boxes, windows and buttons</a></li>
+          <li><a href="counters.html" aria-current="page">Hit counters</a></li>
+          <li><a href="webring.html">Webring and badges</a></li>
+          <li><a href="navigation.html">Menus and bullets</a></li>
+          <li><a href="utilities.html">Utilities</a></li>
+          <li><a href="images.html">Images</a></li>
+          <li><a href="javascript.html">JavaScript add-on</a></li>
+          <li><a href="assets.html">Image sheet</a></li>
+        </ul>
+        <p class="docs-demos">Demos</p>
+        <ul class="gc-nav">
+          <li><a href="../demo/index.html">Dave's Homepage</a></li>
+          <li><a href="../demo/themes.html">All the themes</a></li>
+          <li><a href="../demo/frames.html">Frames layout</a></li>
+        </ul>
+      </nav>
+      <main id="main">
+        <h1>Hit counters</h1>
+        <p class="docs-intro">The number goes in the HTML. To count real visits, add the <a
+      href="javascript.html#counter">JavaScript counter</a>.</p>
+
+
+      <section aria-labelledby="examples">
+      <h2 id="examples">Examples</h2>
+      <div class="docs-example">
+        <div class="docs-live">
+<p>You are visitor number <span class="gc-counter">004211</span></p>
+<p><span class="gc-counter gc-counter-red">000987</span>
+  <span class="gc-counter gc-counter-amber">123456</span></p>
+<p><span class="gc-counter gc-counter-odometer" role="img" aria-label="4211">
+  <span>0</span><span>0</span><span>4</span><span>2</span><span>1</span><span>1</span>
+</span></p>
+        </div>
+        <pre class="docs-code" tabindex="0" aria-label="HTML"><code>&lt;p&gt;You are visitor number &lt;span class="gc-counter"&gt;004211&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span class="gc-counter gc-counter-red"&gt;000987&lt;/span&gt;
+  &lt;span class="gc-counter gc-counter-amber"&gt;123456&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span class="gc-counter gc-counter-odometer" role="img" aria-label="4211"&gt;
+  &lt;span&gt;0&lt;/span&gt;&lt;span&gt;0&lt;/span&gt;&lt;span&gt;4&lt;/span&gt;&lt;span&gt;2&lt;/span&gt;&lt;span&gt;1&lt;/span&gt;&lt;span&gt;1&lt;/span&gt;
+&lt;/span&gt;&lt;/p&gt;</code></pre>
+      </div>
+      <p class="docs-note">The odometer needs one span per digit. Give it
+          <code>role="img"</code> and an <code>aria-label</code> so screen readers
+          hear the number, not each digit.</p>
+      <section class="gc-table-scroll" tabindex="0" aria-label="Examples: class reference">
+        <table class="docs-table">
+          <thead><tr><th scope="col">Class</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+          <tr><td><code>gc-counter</code></td><td>Green LED digits</td></tr>
+          <tr><td><code>gc-counter-red, gc-counter-amber</code></td><td>Other LED colors</td></tr>
+          <tr><td><code>gc-counter-odometer</code></td><td>Digit tiles, one span per digit</td></tr>
+          </tbody>
+        </table>
+      </section>
+      </section>
+        <p class="docs-footer gc-size-2">remembering-gc is in the public domain. This page is
+          generated from <code>docs/src/pages.mjs</code> by <code>npm run docs</code>.</p>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

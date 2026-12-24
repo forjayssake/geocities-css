@@ -1,42 +1,23 @@
 {
   "name": "remembering-gc",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "A CSS framework for making web pages that look like 1990s GeoCities homepages, built with modern CSS.",
   "license": "Unlicense",
-  "type": "module",
-  "main": "dist/geocities.css",
-  "style": "dist/geocities.css",
-  "files": [
-    "dist",
-    "assets/gif",
-    "assets/img",
-    "assets/manifest.json",
-    "LICENSE",
-    "README.md"
-  ],
   "keywords": [
     "css",
     "css-framework",
     "geocities",
     "retro",
-    "90s"
+    "90s",
+    "y2k",
+    "web-1.0",
+    "pixel-art",
+    "gif"
   ],
-  "scripts": {
-    "build": "node scripts/build.mjs",
-    "lint": "stylelint \"src/**/*.css\"",
-    "check": "npm run lint && npm run contrast && npm test && npm run build",
-    "assets": "python3 assets/src/build.py",
-    "contrast": "node scripts/check-contrast.mjs",
-    "test": "node --test \"test/*.test.mjs\""
-  },
-  "devDependencies": {
-    "esbuild": "^0.28.2",
-    "jsdom": "^28.1.0",
-    "lightningcss": "^1.33.0",
-    "stylelint": "^17.16.0",
-    "stylelint-config-standard": "^40.0.0"
-  },
+  "type": "module",
+  "main": "dist/geocities.css",
   "module": "dist/geocities.js",
+  "style": "dist/geocities.css",
   "exports": {
     ".": {
       "style": "./dist/geocities.css",
@@ -48,5 +29,38 @@
     "./js/*": "./dist/js/*.js",
     "./dist/*": "./dist/*",
     "./assets/*": "./assets/*"
+  },
+  "files": [
+    "dist",
+    "assets/gif",
+    "assets/img",
+    "assets/manifest.json",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "lint": "stylelint \"src/**/*.css\"",
+    "check": "npm run lint && npm run contrast && npm test && npm run build && npm run docs && npm run validate",
+    "assets": "python3 assets/src/build.py",
+    "contrast": "node scripts/check-contrast.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "docs": "node scripts/build-docs.mjs",
+    "test:browser": "sh scripts/browser-tests.sh",
+    "validate": "html-validate \"demo/*.html\" \"docs/*.html\""
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "esbuild": "^0.28.2",
+    "html-validate": "^10.9.0",
+    "jsdom": "^28.1.0",
+    "lightningcss": "^1.33.0",
+    "stylelint": "^17.16.0",
+    "stylelint-config-standard": "^40.0.0"
   }
 }

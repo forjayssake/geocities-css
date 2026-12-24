@@ -157,7 +157,7 @@ def write_contact_sheet(manifest):
       its real size and at double size. Every animated GIF has a still version
       in a <code>still/</code> folder next to it, for people who turn off motion:
     </p>
-<pre>&lt;picture&gt;
+<pre tabindex="0" aria-label="HTML">&lt;picture&gt;
   &lt;source srcset="assets/gif/still/email.gif"
           media="(prefers-reduced-motion: reduce)"&gt;
   &lt;img src="assets/gif/email.gif" alt="E-mail me"&gt;
