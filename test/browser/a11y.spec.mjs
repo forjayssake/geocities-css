@@ -5,6 +5,7 @@ import { expect, test } from "@playwright/test";
 import { DEMOS, DESKTOP_ONLY, DOCS, THEMES, VIEWPORTS, open } from "./pages.mjs";
 
 const PAGES = [
+  "index.html",
   ...DEMOS,
   ...DESKTOP_ONLY,
   ...DOCS,

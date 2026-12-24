@@ -7,8 +7,8 @@ GeoCities in the late 1990s: tiled backgrounds, rainbow dividers,
 It uses modern CSS, so pages built with it work on current browsers and
 devices, including phones.
 
-Read the [documentation](docs/index.html), or see it in action on
-[Dave's Homepage](demo/index.html).
+Read the [documentation](https://forjayssake.github.io/geocities-css/docs/), or see it in action on
+[Dave's Homepage](https://forjayssake.github.io/geocities-css/demo/). The site is at <https://forjayssake.github.io/geocities-css/>.
 
 ## Quick start
 

@@ -14,7 +14,7 @@
     "pixel-art",
     "gif"
   ],
-  "homepage": "https://github.com/forjayssake/geocities-css#readme",
+  "homepage": "https://forjayssake.github.io/geocities-css/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/forjayssake/geocities-css.git"
@@ -59,7 +59,7 @@
     "test": "node --test \"test/*.test.mjs\"",
     "docs": "node scripts/build-docs.mjs",
     "test:browser": "sh scripts/browser-tests.sh",
-    "validate": "html-validate \"demo/*.html\" \"docs/*.html\""
+    "validate": "html-validate index.html \"demo/*.html\" \"docs/*.html\""
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",

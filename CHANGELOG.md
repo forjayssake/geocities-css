@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- The docs and demos are published at https://forjayssake.github.io/geocities-css/, and the README links
+  there so they also work from npm.
+
 ## 1.0.0 (2026-12-24)
 
 The first release.

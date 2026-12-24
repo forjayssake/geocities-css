@@ -13,7 +13,7 @@ jobs:
       image: mcr.microsoft.com/playwright:v1.66.1-noble
       options: --ipc=host
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       # The container runs as root but the checked-out files belong to the
       # runner's user, so git needs telling the folder is safe. checkout
       # does this in its own HOME; changing HOME for the whole job (as
