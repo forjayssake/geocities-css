@@ -14,6 +14,14 @@
     "pixel-art",
     "gif"
   ],
+  "homepage": "https://github.com/forjayssake/geocities-css#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/forjayssake/geocities-css.git"
+  },
+  "bugs": {
+    "url": "https://github.com/forjayssake/geocities-css/issues"
+  },
   "type": "module",
   "main": "dist/geocities.css",
   "module": "dist/geocities.js",
