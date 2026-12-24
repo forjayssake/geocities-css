@@ -1,0 +1,50 @@
+# geocities-css
+
+A CSS framework for building web pages that look like they were hosted on
+GeoCities in the late 1990s: tiled backgrounds, rainbow dividers,
+"Under Construction" signs, hit counters, webrings and lots of animated GIFs.
+
+It uses modern CSS, so pages built with it work on current browsers and
+devices, including phones.
+
+> **Status:** early planning. Nothing is ready to use yet. See [PLAN.md](PLAN.md).
+
+## Quick start (planned)
+
+```html
+<link rel="stylesheet" href="geocities.css">
+
+<body class="gc-theme-area51">
+  <h1 class="gc-rainbow">Welcome to My Homepage!!!</h1>
+  <img src="assets/gif/under-construction.gif" alt="Under construction">
+  <hr class="gc-hr-rainbow">
+</body>
+```
+
+Once released, it will also be on npm as `remembering-gc`:
+
+```sh
+npm install remembering-gc
+```
+
+An optional script, `geocities.js`, adds effects CSS can't do on its own,
+such as cursor trails and hit counters.
+
+## Features (planned)
+
+- Classic 90s defaults: serif text, blue and purple links, beveled buttons
+- Themes inspired by the GeoCities "neighborhoods"
+- Components: marquees, blinking text, hit counters, guestbooks, webring bars
+- A library of original animated GIFs and static images, free to use
+- Responsive layouts and accessibility support, including
+  `prefers-reduced-motion`
+
+## Background
+
+- [GeoCities on the Archive Team wiki](https://wiki.archiveteam.org/index.php/GeoCities)
+- [A gallery of archived GeoCities sites](https://geocities.restorativland.org/)
+
+## License
+
+Released into the public domain under [The Unlicense](LICENSE). This covers
+the code and the image assets. Use it for anything, with no attribution needed.
