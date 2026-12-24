@@ -13,6 +13,15 @@
 @import "./base/tables.css";
 @import "./base/forms.css";
 @import "./themes/classic.css";
+@import "./themes/area51.css";
+@import "./themes/hollywood.css";
+@import "./themes/siliconvalley.css";
+@import "./themes/heartland.css";
+@import "./themes/tokyo.css";
+@import "./themes/enchantedforest.css";
+@import "./themes/athens.css";
+@import "./themes/sunsetstrip.css";
+@import "./themes/contrast.css";
 @import "./layout/page.css";
 @import "./components/marquee.css";
 @import "./components/blink.css";
@@ -27,3 +36,4 @@
 @import "./components/construction.css";
 @import "./utilities/text.css";
 @import "./utilities/helpers.css";
+@import "./utilities/backgrounds.css";

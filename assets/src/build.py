@@ -54,6 +54,8 @@ def main():
             "frames": count,
             "alt": a["alt"],
         }
+        if count == 1:
+            entry["colors"] = main_colors(frames[0])
         if count > 1:
             still = ASSETS / a["folder"] / "still" / f"{a['name']}.gif"
             save(still, frames[a["still"]])
@@ -66,6 +68,21 @@ def main():
     (ASSETS / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     write_contact_sheet(manifest)
     print(f"{len(manifest)} images")
+
+
+def main_colors(img, threshold=0.02):
+    """Colors covering at least `threshold` of an image, most common first.
+    The contrast check uses these for background tiles."""
+    pixels = [p for p in img.get_flattened_data() if p[3] >= 128]
+    counts = {}
+    for p in pixels:
+        counts[p[:3]] = counts.get(p[:3], 0) + 1
+    out = []
+    for c, n in sorted(counts.items(), key=lambda kv: -kv[1]):
+        share = n / len(pixels)
+        if share >= threshold:
+            out.append({"color": "#%02x%02x%02x" % c, "share": round(share, 3)})
+    return out
 
 
 def write_contact_sheet(manifest):

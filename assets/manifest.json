@@ -160,16 +160,28 @@
     "width": 96,
     "height": 96,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#000000",
+        "share": 0.987
+      }
+    ]
   },
   {
     "name": "bg-gold-stars",
     "file": "assets/img/bg-gold-stars.gif",
     "kind": "background",
-    "width": 64,
-    "height": 64,
+    "width": 96,
+    "height": 96,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#6a0000",
+        "share": 0.988
+      }
+    ]
   },
   {
     "name": "bg-circuit",
@@ -178,7 +190,25 @@
     "width": 64,
     "height": 64,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#0b4f2a",
+        "share": 0.857
+      },
+      {
+        "color": "#2e9b5f",
+        "share": 0.058
+      },
+      {
+        "color": "#d4af37",
+        "share": 0.043
+      },
+      {
+        "color": "#111111",
+        "share": 0.039
+      }
+    ]
   },
   {
     "name": "bg-gingham",
@@ -187,7 +217,21 @@
     "width": 16,
     "height": 16,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#f08898",
+        "share": 0.5
+      },
+      {
+        "color": "#ffffff",
+        "share": 0.25
+      },
+      {
+        "color": "#cc2233",
+        "share": 0.25
+      }
+    ]
   },
   {
     "name": "bg-hearts",
@@ -196,7 +240,17 @@
     "width": 32,
     "height": 32,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#ffe0ec",
+        "share": 0.947
+      },
+      {
+        "color": "#e0306f",
+        "share": 0.053
+      }
+    ]
   },
   {
     "name": "bg-sparkles",
@@ -205,7 +259,13 @@
     "width": 48,
     "height": 48,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#ffd0ea",
+        "share": 0.968
+      }
+    ]
   },
   {
     "name": "bg-clouds",
@@ -214,7 +274,21 @@
     "width": 96,
     "height": 64,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#7ec0ee",
+        "share": 0.847
+      },
+      {
+        "color": "#ffffff",
+        "share": 0.127
+      },
+      {
+        "color": "#dbe6f0",
+        "share": 0.026
+      }
+    ]
   },
   {
     "name": "bg-parchment",
@@ -223,7 +297,25 @@
     "width": 64,
     "height": 64,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#f1e3c0",
+        "share": 0.596
+      },
+      {
+        "color": "#e8d6ac",
+        "share": 0.24
+      },
+      {
+        "color": "#f8ecd2",
+        "share": 0.105
+      },
+      {
+        "color": "#dcc596",
+        "share": 0.058
+      }
+    ]
   },
   {
     "name": "bg-flames",
@@ -232,7 +324,69 @@
     "width": 64,
     "height": 64,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#000000",
+        "share": 0.539
+      },
+      {
+        "color": "#771f07",
+        "share": 0.036
+      },
+      {
+        "color": "#ffdf6f",
+        "share": 0.036
+      },
+      {
+        "color": "#8f2707",
+        "share": 0.035
+      },
+      {
+        "color": "#2f0f07",
+        "share": 0.034
+      },
+      {
+        "color": "#571707",
+        "share": 0.034
+      },
+      {
+        "color": "#c74707",
+        "share": 0.033
+      },
+      {
+        "color": "#df6f0f",
+        "share": 0.032
+      },
+      {
+        "color": "#df5707",
+        "share": 0.032
+      },
+      {
+        "color": "#470f07",
+        "share": 0.031
+      },
+      {
+        "color": "#efb73f",
+        "share": 0.03
+      },
+      {
+        "color": "#1f0707",
+        "share": 0.03
+      },
+      {
+        "color": "#af3f07",
+        "share": 0.029
+      },
+      {
+        "color": "#9f2f07",
+        "share": 0.029
+      },
+      {
+        "color": "#cf8f17",
+        "share": 0.028
+      }
+    ]
   },
   {
     "name": "badge-any-browser",
@@ -241,7 +395,57 @@
     "width": 88,
     "height": 31,
     "frames": 1,
-    "alt": "Best viewed with any browser"
+    "alt": "Best viewed with any browser",
+    "colors": [
+      {
+        "color": "#000080",
+        "share": 0.117
+      },
+      {
+        "color": "#ababab",
+        "share": 0.115
+      },
+      {
+        "color": "#e5e5e5",
+        "share": 0.113
+      },
+      {
+        "color": "#ffffff",
+        "share": 0.098
+      },
+      {
+        "color": "#cecece",
+        "share": 0.089
+      },
+      {
+        "color": "#000000",
+        "share": 0.086
+      },
+      {
+        "color": "#c2c2c2",
+        "share": 0.083
+      },
+      {
+        "color": "#d9d9d9",
+        "share": 0.068
+      },
+      {
+        "color": "#b7b7b7",
+        "share": 0.065
+      },
+      {
+        "color": "#f0f0f0",
+        "share": 0.062
+      },
+      {
+        "color": "#a0a0a0",
+        "share": 0.062
+      },
+      {
+        "color": "#f8f8f8",
+        "share": 0.042
+      }
+    ]
   },
   {
     "name": "badge-notepad",
@@ -250,7 +454,45 @@
     "width": 88,
     "height": 31,
     "frames": 1,
-    "alt": "Made with Notepad"
+    "alt": "Made with Notepad",
+    "colors": [
+      {
+        "color": "#000000",
+        "share": 0.197
+      },
+      {
+        "color": "#ffffff",
+        "share": 0.154
+      },
+      {
+        "color": "#c9c9c9",
+        "share": 0.116
+      },
+      {
+        "color": "#f6f6f6",
+        "share": 0.1
+      },
+      {
+        "color": "#e4e4e4",
+        "share": 0.094
+      },
+      {
+        "color": "#dbdbdb",
+        "share": 0.088
+      },
+      {
+        "color": "#d2d2d2",
+        "share": 0.084
+      },
+      {
+        "color": "#ededed",
+        "share": 0.082
+      },
+      {
+        "color": "#c0c0c0",
+        "share": 0.062
+      }
+    ]
   },
   {
     "name": "badge-800x600",
@@ -259,7 +501,53 @@
     "width": 88,
     "height": 31,
     "frames": 1,
-    "alt": "Best viewed at 800x600"
+    "alt": "Best viewed at 800x600",
+    "colors": [
+      {
+        "color": "#000000",
+        "share": 0.15
+      },
+      {
+        "color": "#02138b",
+        "share": 0.117
+      },
+      {
+        "color": "#0e71c5",
+        "share": 0.115
+      },
+      {
+        "color": "#094bae",
+        "share": 0.104
+      },
+      {
+        "color": "#0739a2",
+        "share": 0.097
+      },
+      {
+        "color": "#0b5eb9",
+        "share": 0.091
+      },
+      {
+        "color": "#052697",
+        "share": 0.081
+      },
+      {
+        "color": "#ffffff",
+        "share": 0.078
+      },
+      {
+        "color": "#1084d0",
+        "share": 0.062
+      },
+      {
+        "color": "#000080",
+        "share": 0.062
+      },
+      {
+        "color": "#88c2e8",
+        "share": 0.042
+      }
+    ]
   },
   {
     "name": "badge-html",
@@ -268,7 +556,21 @@
     "width": 88,
     "height": 31,
     "frames": 1,
-    "alt": "Hand-coded HTML 3.2"
+    "alt": "Hand-coded HTML 3.2",
+    "colors": [
+      {
+        "color": "#000000",
+        "share": 0.779
+      },
+      {
+        "color": "#33ff33",
+        "share": 0.179
+      },
+      {
+        "color": "#808080",
+        "share": 0.042
+      }
+    ]
   },
   {
     "name": "badge-guestbook",
@@ -277,7 +579,53 @@
     "width": 88,
     "height": 31,
     "frames": 1,
-    "alt": "Sign my guestbook"
+    "alt": "Sign my guestbook",
+    "colors": [
+      {
+        "color": "#e4ac19",
+        "share": 0.125
+      },
+      {
+        "color": "#fbea97",
+        "share": 0.119
+      },
+      {
+        "color": "#f2d165",
+        "share": 0.115
+      },
+      {
+        "color": "#f6dd7e",
+        "share": 0.107
+      },
+      {
+        "color": "#edc54b",
+        "share": 0.102
+      },
+      {
+        "color": "#e9b932",
+        "share": 0.093
+      },
+      {
+        "color": "#400000",
+        "share": 0.087
+      },
+      {
+        "color": "#6b4a00",
+        "share": 0.086
+      },
+      {
+        "color": "#fff6b0",
+        "share": 0.062
+      },
+      {
+        "color": "#e0a000",
+        "share": 0.062
+      },
+      {
+        "color": "#fffad8",
+        "share": 0.042
+      }
+    ]
   },
   {
     "name": "badge-webring",
@@ -286,7 +634,57 @@
     "width": 88,
     "height": 31,
     "frames": 1,
-    "alt": "Webring member"
+    "alt": "Webring member",
+    "colors": [
+      {
+        "color": "#400000",
+        "share": 0.155
+      },
+      {
+        "color": "#ae0e0e",
+        "share": 0.117
+      },
+      {
+        "color": "#f15252",
+        "share": 0.116
+      },
+      {
+        "color": "#ffffff",
+        "share": 0.107
+      },
+      {
+        "color": "#d63737",
+        "share": 0.086
+      },
+      {
+        "color": "#c92929",
+        "share": 0.086
+      },
+      {
+        "color": "#bb1b1b",
+        "share": 0.077
+      },
+      {
+        "color": "#e44545",
+        "share": 0.069
+      },
+      {
+        "color": "#ff6060",
+        "share": 0.062
+      },
+      {
+        "color": "#a00000",
+        "share": 0.062
+      },
+      {
+        "color": "#ffb0b0",
+        "share": 0.042
+      },
+      {
+        "color": "#ffd700",
+        "share": 0.021
+      }
+    ]
   },
   {
     "name": "badge-email",
@@ -295,7 +693,57 @@
     "width": 88,
     "height": 31,
     "frames": 1,
-    "alt": "E-mail me"
+    "alt": "E-mail me",
+    "colors": [
+      {
+        "color": "#45ae45",
+        "share": 0.125
+      },
+      {
+        "color": "#abf1ab",
+        "share": 0.12
+      },
+      {
+        "color": "#59bb59",
+        "share": 0.11
+      },
+      {
+        "color": "#000000",
+        "share": 0.109
+      },
+      {
+        "color": "#97e497",
+        "share": 0.098
+      },
+      {
+        "color": "#6ec96e",
+        "share": 0.094
+      },
+      {
+        "color": "#82d682",
+        "share": 0.092
+      },
+      {
+        "color": "#c0ffc0",
+        "share": 0.062
+      },
+      {
+        "color": "#30a030",
+        "share": 0.062
+      },
+      {
+        "color": "#002000",
+        "share": 0.044
+      },
+      {
+        "color": "#e0ffe0",
+        "share": 0.042
+      },
+      {
+        "color": "#ffffff",
+        "share": 0.041
+      }
+    ]
   },
   {
     "name": "badge-y2k",
@@ -304,7 +752,49 @@
     "width": 88,
     "height": 31,
     "frames": 1,
-    "alt": "Y2K compliant"
+    "alt": "Y2K compliant",
+    "colors": [
+      {
+        "color": "#ffd800",
+        "share": 0.147
+      },
+      {
+        "color": "#070707",
+        "share": 0.125
+      },
+      {
+        "color": "#292929",
+        "share": 0.122
+      },
+      {
+        "color": "#1b1b1b",
+        "share": 0.12
+      },
+      {
+        "color": "#222222",
+        "share": 0.118
+      },
+      {
+        "color": "#151515",
+        "share": 0.103
+      },
+      {
+        "color": "#0e0e0e",
+        "share": 0.099
+      },
+      {
+        "color": "#303030",
+        "share": 0.062
+      },
+      {
+        "color": "#000000",
+        "share": 0.062
+      },
+      {
+        "color": "#989898",
+        "share": 0.042
+      }
+    ]
   },
   {
     "name": "badge-no-frames",
@@ -313,7 +803,57 @@
     "width": 88,
     "height": 31,
     "frames": 1,
-    "alt": "No frames, ever!"
+    "alt": "No frames, ever!",
+    "colors": [
+      {
+        "color": "#601292",
+        "share": 0.12
+      },
+      {
+        "color": "#b06eed",
+        "share": 0.114
+      },
+      {
+        "color": "#8037b6",
+        "share": 0.105
+      },
+      {
+        "color": "#7025a4",
+        "share": 0.1
+      },
+      {
+        "color": "#9049c9",
+        "share": 0.096
+      },
+      {
+        "color": "#000000",
+        "share": 0.086
+      },
+      {
+        "color": "#ffffff",
+        "share": 0.076
+      },
+      {
+        "color": "#a05bdb",
+        "share": 0.073
+      },
+      {
+        "color": "#200030",
+        "share": 0.064
+      },
+      {
+        "color": "#c080ff",
+        "share": 0.062
+      },
+      {
+        "color": "#500080",
+        "share": 0.062
+      },
+      {
+        "color": "#e0c0ff",
+        "share": 0.042
+      }
+    ]
   },
   {
     "name": "badge-remembering-gc",
@@ -322,7 +862,53 @@
     "width": 88,
     "height": 31,
     "frames": 1,
-    "alt": "Made with remembering-gc"
+    "alt": "Made with remembering-gc",
+    "colors": [
+      {
+        "color": "#002020",
+        "share": 0.13
+      },
+      {
+        "color": "#179292",
+        "share": 0.125
+      },
+      {
+        "color": "#89eded",
+        "share": 0.115
+      },
+      {
+        "color": "#5bc9c9",
+        "share": 0.112
+      },
+      {
+        "color": "#72dbdb",
+        "share": 0.1
+      },
+      {
+        "color": "#45b6b6",
+        "share": 0.091
+      },
+      {
+        "color": "#000000",
+        "share": 0.086
+      },
+      {
+        "color": "#2ea4a4",
+        "share": 0.076
+      },
+      {
+        "color": "#a0ffff",
+        "share": 0.062
+      },
+      {
+        "color": "#008080",
+        "share": 0.062
+      },
+      {
+        "color": "#d0ffff",
+        "share": 0.042
+      }
+    ]
   },
   {
     "name": "bullet-red",
@@ -331,7 +917,25 @@
     "width": 13,
     "height": 13,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#600000",
+        "share": 0.372
+      },
+      {
+        "color": "#c00000",
+        "share": 0.35
+      },
+      {
+        "color": "#ff5050",
+        "share": 0.226
+      },
+      {
+        "color": "#ffffff",
+        "share": 0.051
+      }
+    ]
   },
   {
     "name": "bullet-blue",
@@ -340,7 +944,25 @@
     "width": 13,
     "height": 13,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#000060",
+        "share": 0.372
+      },
+      {
+        "color": "#0030d0",
+        "share": 0.35
+      },
+      {
+        "color": "#5090ff",
+        "share": 0.226
+      },
+      {
+        "color": "#ffffff",
+        "share": 0.051
+      }
+    ]
   },
   {
     "name": "bullet-green",
@@ -349,7 +971,25 @@
     "width": 13,
     "height": 13,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#004000",
+        "share": 0.372
+      },
+      {
+        "color": "#00a000",
+        "share": 0.35
+      },
+      {
+        "color": "#60e060",
+        "share": 0.226
+      },
+      {
+        "color": "#ffffff",
+        "share": 0.051
+      }
+    ]
   },
   {
     "name": "bullet-gold",
@@ -358,7 +998,25 @@
     "width": 13,
     "height": 13,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#704000",
+        "share": 0.372
+      },
+      {
+        "color": "#d0a000",
+        "share": 0.35
+      },
+      {
+        "color": "#ffe060",
+        "share": 0.226
+      },
+      {
+        "color": "#ffffff",
+        "share": 0.051
+      }
+    ]
   },
   {
     "name": "bullet-purple",
@@ -367,7 +1025,25 @@
     "width": 13,
     "height": 13,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#300050",
+        "share": 0.372
+      },
+      {
+        "color": "#8020c0",
+        "share": 0.35
+      },
+      {
+        "color": "#c080ff",
+        "share": 0.226
+      },
+      {
+        "color": "#ffffff",
+        "share": 0.051
+      }
+    ]
   },
   {
     "name": "bullet-star",
@@ -376,7 +1052,17 @@
     "width": 11,
     "height": 11,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#ffd800",
+        "share": 0.545
+      },
+      {
+        "color": "#a05000",
+        "share": 0.455
+      }
+    ]
   },
   {
     "name": "bullet-arrow",
@@ -385,7 +1071,17 @@
     "width": 10,
     "height": 11,
     "frames": 1,
-    "alt": ""
+    "alt": "",
+    "colors": [
+      {
+        "color": "#000000",
+        "share": 0.5
+      },
+      {
+        "color": "#e00000",
+        "share": 0.5
+      }
+    ]
   },
   {
     "name": "award-cool-site",
@@ -394,7 +1090,33 @@
     "width": 72,
     "height": 84,
     "frames": 1,
-    "alt": "Cool Site award"
+    "alt": "Cool Site award",
+    "colors": [
+      {
+        "color": "#ffd700",
+        "share": 0.469
+      },
+      {
+        "color": "#5a3a00",
+        "share": 0.158
+      },
+      {
+        "color": "#2040c0",
+        "share": 0.128
+      },
+      {
+        "color": "#a07000",
+        "share": 0.108
+      },
+      {
+        "color": "#000000",
+        "share": 0.086
+      },
+      {
+        "color": "#c08a00",
+        "share": 0.032
+      }
+    ]
   },
   {
     "name": "award-top-5",
@@ -403,7 +1125,37 @@
     "width": 72,
     "height": 84,
     "frames": 1,
-    "alt": "Top 5% of the web award"
+    "alt": "Top 5% of the web award",
+    "colors": [
+      {
+        "color": "#ffd700",
+        "share": 0.509
+      },
+      {
+        "color": "#c02020",
+        "share": 0.128
+      },
+      {
+        "color": "#a07000",
+        "share": 0.111
+      },
+      {
+        "color": "#5a3a00",
+        "share": 0.108
+      },
+      {
+        "color": "#000000",
+        "share": 0.086
+      },
+      {
+        "color": "#c08a00",
+        "share": 0.035
+      },
+      {
+        "color": "#fff6b0",
+        "share": 0.022
+      }
+    ]
   },
   {
     "name": "counter-digits",
@@ -412,6 +1164,44 @@
     "width": 120,
     "height": 16,
     "frames": 1,
-    "alt": "Hit counter digits 0 to 9"
+    "alt": "Hit counter digits 0 to 9",
+    "colors": [
+      {
+        "color": "#ffffff",
+        "share": 0.306
+      },
+      {
+        "color": "#404040",
+        "share": 0.096
+      },
+      {
+        "color": "#505050",
+        "share": 0.094
+      },
+      {
+        "color": "#151515",
+        "share": 0.092
+      },
+      {
+        "color": "#252525",
+        "share": 0.09
+      },
+      {
+        "color": "#101010",
+        "share": 0.082
+      },
+      {
+        "color": "#000000",
+        "share": 0.082
+      },
+      {
+        "color": "#2b2b2b",
+        "share": 0.081
+      },
+      {
+        "color": "#3b3b3b",
+        "share": 0.077
+      }
+    ]
   }
 ]

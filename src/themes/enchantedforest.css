@@ -1,0 +1,41 @@
+/* EnchantedForest: for and by children. Blue sky, clouds and bright
+   yellow buttons. */
+@layer gc.themes {
+  .gc-theme-enchantedforest {
+    --gc-bg: #7ec0ee;
+    --gc-bg-image: url("gc-assets/img/bg-clouds.gif");
+    --gc-text: #000040;
+    --gc-heading: #004d00;
+    --gc-link: #8b0000;
+    --gc-link-visited: #5a0080;
+    --gc-link-hover: #000040;
+    --gc-link-active: #e00;
+    --gc-accent: #004d00;
+    --gc-focus: #000040;
+    --gc-font-body: "Comic Sans MS", "Comic Sans", "Comic Neue",
+      "Chalkboard SE", chalkboard, cursive;
+    --gc-font-heading: "Comic Sans MS", "Comic Sans", "Comic Neue",
+      "Chalkboard SE", chalkboard, cursive;
+    --gc-face: #ffe14d;
+    --gc-face-text: #000;
+    --gc-field: #fff;
+    --gc-field-text: #000040;
+    --gc-bevel-light: #fff9cc;
+    --gc-bevel-highlight: #fff080;
+    --gc-bevel-shadow: #b09000;
+    --gc-bevel-dark: #504000;
+    --gc-title-bg: linear-gradient(90deg, #003a80, #0060b0);
+    --gc-title-text: #fff;
+    --gc-page-bg: transparent;
+    --gc-page-text: inherit;
+    --gc-panel-bg: #fff;
+    --gc-panel-text: #000040;
+    --gc-rainbow-stops: #c00, #c50, #970, #070, #00c, #4b0082, #808;
+    --gc-rainbow-first: #c00;
+
+    background-color: var(--gc-bg);
+    background-image: var(--gc-bg-image);
+    color: var(--gc-text);
+    font-family: var(--gc-font-body);
+  }
+}

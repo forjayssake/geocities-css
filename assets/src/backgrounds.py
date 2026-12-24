@@ -43,11 +43,13 @@ def stars():
 
 @asset("bg-gold-stars", "img", "", "background")
 def gold_stars():
-    im = canvas(64, 64, "#6a0000")
-    for x, y in ((12, 12), (44, 44)):
-        sprite(im, x, y, STAR_9, {"#": "#ffd700"})
-    for x, y in ((44, 14), (12, 46)):
-        px(im, x, y, "#ffd700")
+    # The stars are a darker gold than the theme's headings and links, so
+    # they stay behind the text instead of competing with it.
+    im = canvas(96, 96, "#6a0000")
+    for x, y in ((14, 14), (62, 38), (26, 70)):
+        sprite(im, x, y, STAR_9, {"#": "#a87a10"})
+    for x, y in ((70, 8), (8, 50), (80, 84), (48, 60)):
+        px(im, x, y, "#a87a10")
     return im
 
 

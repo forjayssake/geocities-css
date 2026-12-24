@@ -1,0 +1,1 @@
+@layer gc.reset, gc.base, gc.themes, gc.layout, gc.components, gc.utilities;@layer gc.themes{@media (prefers-contrast:more){:root,[class*=gc-theme-]{--gc-bg-image:none}}}

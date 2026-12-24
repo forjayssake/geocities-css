@@ -1,0 +1,45 @@
+/* SiliconValley: computers. A gray window on a circuit board. The board is
+   busy, so the gc-page column gets a solid gray backing. */
+@layer gc.themes {
+  .gc-theme-siliconvalley {
+    --gc-bg: #0b4f2a;
+    --gc-bg-image: url("gc-assets/img/bg-circuit.gif");
+    --gc-text: #fff;
+    --gc-heading: #000080;
+    --gc-link: #00e;
+    --gc-link-visited: #551a8b;
+    --gc-link-hover: #00e;
+    --gc-link-active: #e00;
+    --gc-accent: #000080;
+    --gc-focus: #000;
+    --gc-font-body: verdana, geneva, tahoma, sans-serif;
+    --gc-font-heading: "Arial Black", arial, helvetica, sans-serif;
+    --gc-face: #c0c0c0;
+    --gc-face-text: #000;
+    --gc-field: #fff;
+    --gc-field-text: #000;
+    --gc-bevel-light: #fff;
+    --gc-bevel-highlight: #dfdfdf;
+    --gc-bevel-shadow: #808080;
+    --gc-bevel-dark: #0a0a0a;
+    --gc-title-bg: linear-gradient(90deg, #000080, #0a64ad);
+    --gc-title-text: #fff;
+    --gc-page-bg: #c0c0c0;
+    --gc-page-text: #000;
+    --gc-panel-bg: #fff;
+    --gc-panel-text: #000;
+    --gc-rainbow-stops: #c00, #c50, #970, #070, #00c, #4b0082, #808;
+    --gc-rainbow-first: #c00;
+
+    background-color: var(--gc-bg);
+    background-image: var(--gc-bg-image);
+    color: var(--gc-text);
+    font-family: var(--gc-font-body);
+  }
+
+  /* The gray column looks like a window, so give it a bevel. */
+  .gc-theme-siliconvalley .gc-page,
+  .gc-page.gc-theme-siliconvalley {
+    box-shadow: var(--gc-bevel-out-shadow);
+  }
+}

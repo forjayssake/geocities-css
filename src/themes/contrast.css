@@ -1,0 +1,11 @@
+/* When someone asks for more contrast, drop the tiled backgrounds and keep
+   the plain background color behind the text. This file is loaded after
+   the themes so it wins over them. */
+@layer gc.themes {
+  @media (prefers-contrast: more) {
+    :root,
+    [class*="gc-theme-"] {
+      --gc-bg-image: none;
+    }
+  }
+}

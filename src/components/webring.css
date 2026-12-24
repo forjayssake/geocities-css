@@ -25,12 +25,14 @@
     text-align: center;
   }
 
+  /* Themes whose button color is far from their page color set these, so
+     links stay readable on the bar. */
   .gc-webring a {
-    color: var(--gc-webring-link, #00e);
+    color: var(--gc-webring-link, var(--gc-link, #00e));
   }
 
   .gc-webring a:visited {
-    color: var(--gc-webring-link-visited, #551a8b);
+    color: var(--gc-webring-link-visited, var(--gc-link-visited, #551a8b));
   }
 
   .gc-webring-title {

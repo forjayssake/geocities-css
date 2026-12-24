@@ -1,0 +1,40 @@
+/* Hollywood: movies and celebrities. A red carpet with gold stars. */
+@layer gc.themes {
+  .gc-theme-hollywood {
+    --gc-bg: #6a0000;
+    --gc-bg-image: url("gc-assets/img/bg-gold-stars.gif");
+    --gc-text: #fff;
+    --gc-heading: #ffd700;
+    --gc-link: #ffd700;
+    --gc-link-visited: #ffa0a0;
+    --gc-link-hover: #fff;
+    --gc-link-active: #ff0;
+    --gc-accent: #a07800;
+    --gc-focus: #fff;
+    --gc-font-body: georgia, "Times New Roman", serif;
+    --gc-font-heading: georgia, "Times New Roman", serif;
+    --gc-face: #ffd700;
+    --gc-face-text: #400000;
+    --gc-field: #fff8e0;
+    --gc-field-text: #000;
+    --gc-bevel-light: #fff6b0;
+    --gc-bevel-highlight: #ffe766;
+    --gc-bevel-shadow: #a07800;
+    --gc-bevel-dark: #503c00;
+    --gc-title-bg: linear-gradient(90deg, #400000, #8b0000);
+    --gc-title-text: #ffd700;
+    --gc-webring-link: #800000;
+    --gc-webring-link-visited: #600060;
+    --gc-page-bg: transparent;
+    --gc-page-text: inherit;
+    --gc-panel-bg: #fff8e0;
+    --gc-panel-text: #400000;
+    --gc-rainbow-stops: #f33, #f90, #ff0, #3f3, #3cf, #99f, #f6f;
+    --gc-rainbow-first: #f33;
+
+    background-color: var(--gc-bg);
+    background-image: var(--gc-bg-image);
+    color: var(--gc-text);
+    font-family: var(--gc-font-body);
+  }
+}

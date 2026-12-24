@@ -190,7 +190,7 @@ TRANSPARENT_KEY = (255, 0, 255)
 
 
 def _palettize(frames):
-    data = [list(f.getdata()) for f in frames]
+    data = [list(f.get_flattened_data()) for f in frames]
     transparent = any(p[3] < 128 for d in data for p in d)
     colors = sorted({p[:3] for d in data for p in d if p[3] >= 128})
     limit = 255 if transparent else 256
@@ -201,7 +201,7 @@ def _palettize(frames):
         q = sample.quantize(limit, method=Image.Quantize.MEDIANCUT,
                             dither=Image.Dither.NONE)
         pal = q.getpalette()
-        mapping = {c: tuple(pal[i * 3:i * 3 + 3]) for c, i in zip(colors, q.getdata())}
+        mapping = {c: tuple(pal[i * 3:i * 3 + 3]) for c, i in zip(colors, q.get_flattened_data())}
         colors = sorted(set(mapping.values()))
     offset = 1 if transparent else 0
     index = {c: i + offset for i, c in enumerate(colors)}
@@ -258,7 +258,7 @@ def _verify(path, frames, mapping):
     if len(got) != len(frames):
         raise AssertionError(f"{path.name}: wrote {len(frames)} frames, read {len(got)}")
     for n, (want, have) in enumerate(zip(frames, got)):
-        for a, b in zip(want.getdata(), have.getdata()):
+        for a, b in zip(want.get_flattened_data(), have.get_flattened_data()):
             if a[3] < 128:
                 ok = b[3] < 128
             else:

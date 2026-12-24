@@ -24,8 +24,9 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "lint": "stylelint \"src/**/*.css\"",
-    "check": "npm run lint && npm run build",
-    "assets": "python3 assets/src/build.py"
+    "check": "npm run lint && npm run contrast && npm run build",
+    "assets": "python3 assets/src/build.py",
+    "contrast": "node scripts/check-contrast.mjs"
   },
   "devDependencies": {
     "lightningcss": "^1.33.0",

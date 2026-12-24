@@ -7,6 +7,11 @@
   <link rel="stylesheet" href="../dist/geocities.css">
 </head>
 <body class="gc-theme-classic">
+  <script>
+    // Demo only: ?theme=area51 shows this page in another theme.
+    const theme = new URLSearchParams(location.search).get("theme");
+    if (theme && /^[a-z0-9]+$/.test(theme)) document.body.className = "gc-theme-" + theme;
+  </script>
   <main class="gc-page">
     <div class="gc-center">
       <p><picture><source srcset="../assets/gif/still/welcome.gif" media="(prefers-reduced-motion: reduce)"><img src="../assets/gif/welcome.gif" alt="Welcome to my homepage!" class="gc-pixelated" width="200" height="44"></picture></p>
@@ -112,7 +117,19 @@
         <li><a href="#"><img class="gc-badge" src="../assets/img/badge-webring.gif" alt="Webring member"></a></li>
         <li><a href="#"><img class="gc-badge" src="../assets/img/badge-remembering-gc.gif" alt="Made with remembering-gc"></a></li>
       </ul>
-      <p><a href="components.html">See all the components</a> | <a href="../docs/assets.html">See all the images</a></p>
+      <p><a href="components.html">See all the components</a> | <a href="themes.html">See all the themes</a> |
+        <a href="../docs/assets.html">See all the images</a></p>
+      <p>Try a theme:
+        <a href="?theme=classic">Classic</a> |
+        <a href="?theme=area51">Area51</a> |
+        <a href="?theme=hollywood">Hollywood</a> |
+        <a href="?theme=siliconvalley">SiliconValley</a> |
+        <a href="?theme=heartland">Heartland</a> |
+        <a href="?theme=tokyo">Tokyo</a> |
+        <a href="?theme=enchantedforest">EnchantedForest</a> |
+        <a href="?theme=athens">Athens</a> |
+        <a href="?theme=sunsetstrip">SunsetStrip</a>
+      </p>
       <p class="gc-font-courier">Last updated: December 24, 1998</p>
       <address><picture><source srcset="../assets/gif/still/email.gif" media="(prefers-reduced-motion: reduce)"><img src="../assets/gif/email.gif" alt="" width="26" height="18"></picture> E-mail me at <a href="mailto:dave@example.com">dave@example.com</a></address>
     </footer>

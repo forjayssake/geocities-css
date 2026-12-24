@@ -1,0 +1,40 @@
+/* SunsetStrip: rock music and nightlife. Black and neon over flames. The
+   flames are busy, so the gc-page column gets a solid black backing. */
+@layer gc.themes {
+  .gc-theme-sunsetstrip {
+    --gc-bg: #000;
+    --gc-bg-image: url("gc-assets/img/bg-flames.gif");
+    --gc-text: #fff;
+    --gc-heading: #f60;
+    --gc-link: #fc0;
+    --gc-link-visited: #f6c;
+    --gc-link-hover: #fff;
+    --gc-link-active: #f00;
+    --gc-accent: #f60;
+    --gc-focus: #fff;
+    --gc-font-body: verdana, geneva, tahoma, sans-serif;
+    --gc-font-heading: impact, haettenschweiler, "Arial Narrow Bold",
+      sans-serif;
+    --gc-face: #333;
+    --gc-face-text: #fff;
+    --gc-field: #000;
+    --gc-field-text: #fff;
+    --gc-bevel-light: #888;
+    --gc-bevel-highlight: #555;
+    --gc-bevel-shadow: #111;
+    --gc-bevel-dark: #000;
+    --gc-title-bg: linear-gradient(90deg, #ff4500, #fc0);
+    --gc-title-text: #000;
+    --gc-page-bg: #000;
+    --gc-page-text: #fff;
+    --gc-panel-bg: #000;
+    --gc-panel-text: #fff;
+    --gc-rainbow-stops: #f33, #f90, #ff0, #3f3, #3cf, #99f, #f6f;
+    --gc-rainbow-first: #f33;
+
+    background-color: var(--gc-bg);
+    background-image: var(--gc-bg-image);
+    color: var(--gc-text);
+    font-family: var(--gc-font-body);
+  }
+}

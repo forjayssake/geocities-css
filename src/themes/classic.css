@@ -1,5 +1,8 @@
 /* The default look: Netscape gray, black text, blue links.
-   Every theme sets these same properties. The :root rule makes this the
+
+   Every theme sets the same custom properties, then applies the background,
+   text color and font to the element it is on. So a theme class works on
+   <body> or on any section of a page. The :root rule makes this theme the
    default when no theme class is used. */
 @layer gc.themes {
   :root,
@@ -22,7 +25,7 @@
     --gc-font-ui: "MS Sans Serif", "Microsoft Sans Serif", tahoma, arial,
       sans-serif;
 
-    /* Window chrome: button faces, fields and bevel colors. */
+    /* Button faces, fields and the four bevel colors. */
     --gc-face: #c0c0c0;
     --gc-face-text: #000;
     --gc-field: #fff;
@@ -33,31 +36,34 @@
     --gc-bevel-dark: #0a0a0a;
 
     /* Window title bars. */
-    --gc-title-bg: linear-gradient(90deg, #000080, #1084d0);
+    --gc-title-bg: linear-gradient(90deg, #000080, #0a64ad);
     --gc-title-text: #fff;
 
-    /* The gc-page column, and the solid gc-panel used behind text on busy
-       backgrounds. */
+    /* The gc-page column. Themes with busy tiles give it a solid color so
+       text stays readable. gc-panel is a solid box for the same purpose. */
     --gc-page-bg: transparent;
     --gc-page-text: inherit;
     --gc-panel-bg: #fff;
     --gc-panel-text: #000;
 
+    /* Rainbow text colors, dark enough for a light page. */
+    --gc-rainbow-stops: #c00, #c50, #970, #070, #00c, #4b0082, #808;
+    --gc-rainbow-first: #c00;
+
     /* Page width, as on an 800x600 monitor. */
     --gc-page-width: 760px;
   }
 
-  .gc-theme-classic {
+  .gc-theme-classic,
+  .gc-theme-white {
     background-color: var(--gc-bg);
     background-image: var(--gc-bg-image);
     color: var(--gc-text);
+    font-family: var(--gc-font-body);
   }
 
   /* The other common default: a plain white page. */
   .gc-theme-white {
     --gc-bg: #fff;
-
-    background-color: var(--gc-bg);
-    color: var(--gc-text);
   }
 }

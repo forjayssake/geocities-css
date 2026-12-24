@@ -7,11 +7,11 @@ GeoCities in the late 1990s: tiled backgrounds, rainbow dividers,
 It uses modern CSS, so pages built with it work on current browsers and
 devices, including phones.
 
-> **Status:** early development. The base styles, the classic theme and the
-> core components work; more themes, layouts, images and the JavaScript
-> add-on are still to come. See [PLAN.md](PLAN.md).
+> **Status:** early development. The base styles, components, themes and
+> images work; the layouts and the JavaScript add-on are still to come. See
+> [PLAN.md](PLAN.md).
 
-## Quick start (planned)
+## Quick start
 
 ```html
 <link rel="stylesheet" href="dist/geocities.css">
@@ -22,6 +22,29 @@ devices, including phones.
   <hr class="gc-hr-rainbow">
 </body>
 ```
+
+## Themes
+
+Put a theme class on `<body>`, or on any section of a page. Each is named
+after a GeoCities neighborhood:
+
+| Class | Look |
+|---|---|
+| `gc-theme-classic` | Netscape gray (the default) |
+| `gc-theme-white` | Plain white |
+| `gc-theme-area51` | Green terminal text on a starfield |
+| `gc-theme-hollywood` | Red carpet and gold stars |
+| `gc-theme-siliconvalley` | Gray window on a circuit board |
+| `gc-theme-heartland` | Red gingham and a cream page |
+| `gc-theme-tokyo` | Bright pinks and sparkles |
+| `gc-theme-enchantedforest` | Blue sky, clouds, Comic Sans |
+| `gc-theme-athens` | Dark ink on parchment |
+| `gc-theme-sunsetstrip` | Black and neon over flames |
+
+Every theme passes WCAG AA contrast (`npm run contrast` checks this). Busy
+backgrounds put a solid backing behind `gc-page`, so keep your text inside
+it. Add a `gc-bg-*` class, such as `gc-bg-hearts`, to use any background
+with any theme.
 
 Once released, it will also be on npm as `remembering-gc`:
 
@@ -45,13 +68,15 @@ such as cursor trails and hit counters.
 
 ```sh
 npm install
+npm run check   # lint, check theme contrast, then build
 npm run lint    # check the CSS in src/
 npm run build   # write dist/ from src/
 npm run assets  # redraw every image in assets/ (needs Python 3 and Pillow)
 ```
 
 Open [demo/index.html](demo/index.html) in a browser to see the result, and
-[demo/components.html](demo/components.html) for every component and
+[demo/components.html](demo/components.html) for every component,
+[demo/themes.html](demo/themes.html) for every theme and
 [docs/assets.html](docs/assets.html) for every image.
 
 The images are drawn by Python scripts in `assets/src/`, so change a script
