@@ -12,10 +12,13 @@ jobs:
     container:
       image: mcr.microsoft.com/playwright:v1.66.1-noble
       options: --ipc=host
-    env:
-      HOME: /root # Firefox refuses to start as root without this
     steps:
       - uses: actions/checkout@v4
+      # The container runs as root but the checked-out files belong to the
+      # runner's user, so git needs telling the folder is safe. checkout
+      # does this in its own HOME; changing HOME for the whole job (as
+      # Firefox needs) would lose it, so HOME is only changed below.
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
       - run: npm ci
       - name: Lint, contrast, unit tests, build, docs, HTML validation
         run: npm run check
@@ -23,6 +26,8 @@ jobs:
         run: git diff --exit-code
       - name: Accessibility and screenshot tests
         run: npx playwright test
+        env:
+          HOME: /root # Firefox refuses to start as root without this
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
