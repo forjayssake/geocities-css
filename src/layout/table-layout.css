@@ -1,0 +1,76 @@
+/* The look of a page laid out with <table border="1">, made with a grid
+   of ordinary elements, so the HTML stays meaningful to screen readers.
+
+   <div class="gc-table-layout gc-table-layout-3">
+     <header class="gc-cell-wide">Banner</header>
+     <aside>Links</aside>
+     <main>Content</main>
+     <aside>News</aside>
+     <footer class="gc-cell-wide">Footer</footer>
+   </div>
+
+   Columns: gc-table-layout-2 (sidebar and content), gc-table-layout-3
+   (sidebars on both sides), or set --gc-columns yourself. gc-cell-wide
+   spans every column. gc-borderless hides the borders, like border="0".
+   On narrow screens every cell becomes full width.
+
+   Set --gc-cell-padding and --gc-cell-spacing like cellpadding and
+   cellspacing. */
+@layer gc.layout {
+  .gc-table-layout {
+    --gc-columns: minmax(0, 1fr);
+
+    display: grid;
+    grid-template-columns: var(--gc-columns);
+    gap: var(--gc-cell-spacing, 2px);
+    margin-block: 1rem;
+    padding: var(--gc-cell-spacing, 2px);
+    border: 1px solid;
+    border-color: var(--gc-bevel-light, #fff) var(--gc-bevel-shadow, #808080)
+      var(--gc-bevel-shadow, #808080) var(--gc-bevel-light, #fff);
+  }
+
+  .gc-table-layout-2 {
+    --gc-columns: minmax(9rem, 1fr) minmax(0, 3fr);
+  }
+
+  .gc-table-layout-3 {
+    --gc-columns: minmax(8rem, 1fr) minmax(0, 3fr) minmax(8rem, 1fr);
+  }
+
+  .gc-table-layout > * {
+    min-width: 0;
+    margin: 0;
+    padding: var(--gc-cell-padding, 0.5rem);
+    border: 1px solid;
+    border-color: var(--gc-bevel-shadow, #808080) var(--gc-bevel-light, #fff)
+      var(--gc-bevel-light, #fff) var(--gc-bevel-shadow, #808080);
+    background: var(--gc-page-bg, transparent);
+    color: var(--gc-page-text, inherit);
+  }
+
+  .gc-table-layout > * > :first-child {
+    margin-top: 0;
+  }
+
+  .gc-table-layout > * > :last-child {
+    margin-bottom: 0;
+  }
+
+  .gc-cell-wide {
+    grid-column: 1 / -1;
+  }
+
+  .gc-table-layout.gc-borderless,
+  .gc-table-layout.gc-borderless > * {
+    border: 0;
+  }
+
+  @media (width <= 40em) {
+    .gc-table-layout,
+    .gc-table-layout-2,
+    .gc-table-layout-3 {
+      --gc-columns: minmax(0, 1fr);
+    }
+  }
+}

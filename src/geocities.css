@@ -23,6 +23,8 @@
 @import "./themes/sunsetstrip.css";
 @import "./themes/contrast.css";
 @import "./layout/page.css";
+@import "./layout/frames.css";
+@import "./layout/table-layout.css";
 @import "./components/marquee.css";
 @import "./components/blink.css";
 @import "./components/rainbow.css";
@@ -34,6 +36,8 @@
 @import "./components/badge.css";
 @import "./components/new.css";
 @import "./components/construction.css";
+@import "./components/nav.css";
 @import "./utilities/text.css";
 @import "./utilities/helpers.css";
 @import "./utilities/backgrounds.css";
+@import "./utilities/lists.css";

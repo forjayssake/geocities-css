@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dave's Table Layout</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+</head>
+<body class="gc-theme-classic">
+  <script>
+    // Demo only: ?theme=area51 shows this page in another theme.
+    const theme = new URLSearchParams(location.search).get("theme");
+    if (theme && /^[a-z0-9]+$/.test(theme)) document.body.className = "gc-theme-" + theme;
+  </script>
+  <div class="gc-page gc-page-wide">
+    <div class="gc-table-layout gc-table-layout-3">
+      <header class="gc-cell-wide gc-center">
+        <h1>Dave's Table Layout</h1>
+        <p>Three columns, like <code>&lt;table border="1"&gt;</code>, but made of real
+          <code>header</code>, <code>aside</code>, <code>main</code> and <code>footer</code> elements.</p>
+      </header>
+
+      <aside aria-label="Menu">
+        <h2 class="gc-size-4">Menu</h2>
+        <ul class="gc-nav gc-bullet-arrow">
+          <li><a href="layouts.html" aria-current="page">Home</a></li>
+          <li><a href="frames.html">Frames page</a></li>
+          <li><a href="themes.html">Themes</a></li>
+          <li><a href="index.html">Guestbook</a></li>
+        </ul>
+      </aside>
+
+      <main>
+        <h2>What's New</h2>
+        <p>
+          I redid my whole site with tables! The menu is on the left and my
+          news is on the right. On a phone, the cells stack up in order.
+        </p>
+        <ul class="gc-bullet-green">
+          <li>Added the cat pictures <span class="gc-new">New!</span></li>
+          <li>Fixed the guestbook</li>
+          <li>Learned how to make tables</li>
+        </ul>
+      </main>
+
+      <aside aria-label="News">
+        <h2 class="gc-size-4">Cool Stuff</h2>
+        <p class="gc-center"><img src="../assets/img/award-cool-site.gif" alt="Cool Site award" width="72" height="84"></p>
+        <p>Visitors: <span class="gc-counter">000042</span></p>
+      </aside>
+
+      <footer class="gc-cell-wide gc-center">
+        <p class="gc-size-2">Copyright 1999 Dave. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <h2>Two columns, no borders</h2>
+    <div class="gc-table-layout gc-table-layout-2 gc-borderless">
+      <aside aria-label="Side menu" class="gc-box">
+        <ul class="gc-nav gc-nav-buttons">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="frames.html">Frames</a></li>
+        </ul>
+      </aside>
+      <section aria-label="Example content">
+        <p>
+          Most real pages used <code>border="0"</code> so the table was
+          invisible. Add <code>gc-borderless</code> for that.
+        </p>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

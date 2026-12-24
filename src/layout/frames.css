@@ -1,0 +1,113 @@
+/* A frameset look-alike: a navigation frame beside the main frame, with
+   an optional banner frame on top. On wide screens each frame fills the
+   window and scrolls on its own, like real frames. On narrow screens the
+   frames stack and scroll with the page.
+
+   <body class="gc-frames gc-frames-top">
+     <header class="gc-frame-top">Banner</header>
+     <nav class="gc-frame-nav">Links</nav>
+     <main class="gc-frame-main">Content</main>
+   </body>
+
+   It can also go on a div inside the page. Variants: gc-frames-right puts
+   the navigation on the right; gc-frames-top adds the banner row. Set
+   --gc-frame-nav-width to change the navigation width. */
+@layer gc.layout {
+  .gc-frames {
+    display: grid;
+    grid-template-areas: "nav main";
+    grid-template-columns: var(--gc-frame-nav-width, 12rem) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    gap: var(--gc-frame-border, 6px);
+    height: 100vh;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    background: var(--gc-face, #c0c0c0);
+  }
+
+  .gc-frames-right {
+    grid-template-areas: "main nav";
+    grid-template-columns: minmax(0, 1fr) var(--gc-frame-nav-width, 12rem);
+  }
+
+  .gc-frames-top {
+    grid-template-areas:
+      "top top"
+      "nav main";
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  .gc-frames-top.gc-frames-right {
+    grid-template-areas:
+      "top top"
+      "main nav";
+  }
+
+  .gc-frame-top {
+    grid-area: top;
+  }
+
+  .gc-frame-nav {
+    grid-area: nav;
+  }
+
+  .gc-frame-main {
+    grid-area: main;
+  }
+
+  /* Each frame shows the page background, with the theme's solid backing
+     on top of it when the theme has one. */
+  .gc-frame-top,
+  .gc-frame-nav,
+  .gc-frame-main {
+    min-width: 0;
+    min-height: 0;
+    overflow: auto;
+    padding: 0.5rem 1rem;
+    background-color: var(--gc-bg, #c0c0c0);
+    background-image: linear-gradient(
+        var(--gc-page-bg, transparent),
+        var(--gc-page-bg, transparent)
+      ),
+      var(--gc-bg-image, none);
+    color: var(--gc-page-text, inherit);
+    box-shadow: var(--gc-bevel-field-shadow);
+  }
+
+  :is(.gc-frame-top, .gc-frame-nav, .gc-frame-main) > :first-child {
+    margin-top: 0.25rem;
+  }
+
+  :is(.gc-frame-top, .gc-frame-nav, .gc-frame-main) > :last-child {
+    margin-bottom: 0.25rem;
+  }
+
+  @media (width <= 40em) {
+    .gc-frames,
+    .gc-frames-right {
+      grid-template-areas:
+        "nav"
+        "main";
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto;
+      height: auto;
+      min-height: 100vh;
+    }
+
+    .gc-frames-top,
+    .gc-frames-top.gc-frames-right {
+      grid-template-areas:
+        "top"
+        "nav"
+        "main";
+      grid-template-rows: auto;
+    }
+
+    .gc-frame-top,
+    .gc-frame-nav,
+    .gc-frame-main {
+      overflow: visible;
+    }
+  }
+}

@@ -1,0 +1,56 @@
+/* A vertical menu of links, for a sidebar or navigation frame.
+
+   <ul class="gc-nav">
+     <li><a href="index.html">Home</a></li>
+     <li><a href="cats.html">My Cats</a></li>
+   </ul>
+
+   gc-nav-buttons turns each link into a full-width beveled button. Mark
+   the current page with aria-current="page". */
+@layer gc.components {
+  .gc-nav {
+    margin: 0 0 1rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  /* With a gc-bullet-* class, leave room for the picture bullets. */
+  .gc-nav[class*="gc-bullet-"] {
+    padding-inline-start: 1.25rem;
+  }
+
+  .gc-nav a {
+    display: block;
+    padding: 0.35rem 0.25rem;
+  }
+
+  .gc-nav a[aria-current="page"] {
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  .gc-nav-buttons li + li {
+    margin-top: 4px;
+  }
+
+  .gc-nav-buttons a,
+  .gc-nav-buttons a:visited {
+    padding: 0.35rem 0.75rem;
+    background: var(--gc-face, #c0c0c0);
+    color: var(--gc-face-text, #000);
+    box-shadow: var(--gc-bevel-out-shadow);
+    font-family: var(--gc-font-ui, sans-serif);
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .gc-nav-buttons a:active,
+  .gc-nav-buttons a[aria-current="page"] {
+    box-shadow: var(--gc-bevel-in-shadow);
+  }
+
+  .gc-nav-buttons a:focus-visible {
+    outline: 2px dotted var(--gc-focus, #000);
+    outline-offset: 2px;
+  }
+}

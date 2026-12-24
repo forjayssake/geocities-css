@@ -7,8 +7,8 @@ GeoCities in the late 1990s: tiled backgrounds, rainbow dividers,
 It uses modern CSS, so pages built with it work on current browsers and
 devices, including phones.
 
-> **Status:** early development. The base styles, components, themes and
-> images work; the layouts and the JavaScript add-on are still to come. See
+> **Status:** early development. The base styles, components, themes,
+> layouts and images work; the JavaScript add-on is still to come. See
 > [PLAN.md](PLAN.md).
 
 ## Quick start
@@ -45,6 +45,19 @@ Every theme passes WCAG AA contrast (`npm run contrast` checks this). Busy
 backgrounds put a solid backing behind `gc-page`, so keep your text inside
 it. Add a `gc-bg-*` class, such as `gc-bg-hearts`, to use any background
 with any theme.
+
+## Layouts
+
+- `gc-page`: a centered 760px column (`gc-page-wide` is 1000px) that goes
+  full width on phones
+- `gc-frames`: a frameset look-alike with a navigation frame, a main frame
+  and an optional banner (`gc-frames-top`). Each frame scrolls on its own on
+  wide screens; on phones they stack.
+- `gc-table-layout`: looks like a `<table border="1">` page layout, in two or
+  three columns, but uses real `header`, `aside`, `main` and `footer`
+  elements. It becomes one column on phones.
+
+See [demo/frames.html](demo/frames.html) and [demo/layouts.html](demo/layouts.html).
 
 Once released, it will also be on npm as `remembering-gc`:
 

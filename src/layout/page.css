@@ -1,4 +1,7 @@
-/* A centered fixed-width column that goes full width on small screens. */
+/* A centered fixed-width column that goes full width on small screens.
+
+   gc-page-wide is 1000px wide, for three-column layouts. gc-page-left sits
+   on the left, as a page without <center> did. */
 @layer gc.layout {
   .gc-page {
     width: 100%;
@@ -11,5 +14,9 @@
 
   .gc-page-wide {
     --gc-page-width: 1000px;
+  }
+
+  .gc-page-left {
+    margin-inline: 0;
   }
 }

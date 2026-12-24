@@ -1,0 +1,32 @@
+/* Picture bullets for lists, from assets/img/.
+
+   <ul class="gc-bullet-red"><li>My cats</li></ul> */
+@layer gc.utilities {
+  .gc-bullet-red {
+    list-style-image: url("gc-assets/img/bullet-red.gif");
+  }
+
+  .gc-bullet-blue {
+    list-style-image: url("gc-assets/img/bullet-blue.gif");
+  }
+
+  .gc-bullet-green {
+    list-style-image: url("gc-assets/img/bullet-green.gif");
+  }
+
+  .gc-bullet-gold {
+    list-style-image: url("gc-assets/img/bullet-gold.gif");
+  }
+
+  .gc-bullet-purple {
+    list-style-image: url("gc-assets/img/bullet-purple.gif");
+  }
+
+  .gc-bullet-star {
+    list-style-image: url("gc-assets/img/bullet-star.gif");
+  }
+
+  .gc-bullet-arrow {
+    list-style-image: url("gc-assets/img/bullet-arrow.gif");
+  }
+}

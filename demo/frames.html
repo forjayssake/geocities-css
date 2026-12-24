@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dave's Frames Page</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+</head>
+<body class="gc-frames gc-frames-top">
+  <script>
+    // Demo only: ?theme=area51 shows this page in another theme.
+    const theme = new URLSearchParams(location.search).get("theme");
+    if (theme && /^[a-z0-9]+$/.test(theme)) document.body.classList.add("gc-theme-" + theme);
+  </script>
+  <header class="gc-frame-top gc-center">
+    <h1 class="gc-rainbow gc-font-comic">Dave's Frames Page</h1>
+  </header>
+
+  <nav class="gc-frame-nav" aria-label="Site">
+    <ul class="gc-nav gc-nav-buttons">
+      <li><a href="frames.html" aria-current="page">Home</a></li>
+      <li><a href="#cats">My Cats</a></li>
+      <li><a href="#music">Music</a></li>
+      <li><a href="index.html">Guestbook</a></li>
+      <li><a href="layouts.html">Table layout</a></li>
+    </ul>
+    <p class="gc-center"><img src="../assets/gif/still/globe.gif" alt="" width="32" height="32"></p>
+    <ul class="gc-nav gc-bullet-red">
+      <li><a href="?theme=classic">Classic</a></li>
+      <li><a href="?theme=area51">Area51</a></li>
+      <li><a href="?theme=heartland">Heartland</a></li>
+      <li><a href="?theme=sunsetstrip">SunsetStrip</a></li>
+    </ul>
+  </nav>
+
+  <main class="gc-frame-main">
+    <h2>Welcome!</h2>
+    <p>
+      This page uses <b>frames</b>! The menu on the left stays put while you
+      scroll this part. On a phone the frames stack on top of each other.
+    </p>
+    <h2 id="cats">My Cats</h2>
+    <ul class="gc-bullet-star">
+      <li>Mittens: likes to sleep on the monitor</li>
+      <li>Mr. Whiskers: chases the mouse (the computer one)</li>
+    </ul>
+    <h2 id="music">Music I Like</h2>
+    <p>
+      Lots of stuff! Here is a long paragraph so that this frame scrolls on
+      its own. Lorem ipsum is boring, so instead here is a list of every
+      band I have seen live, which is three.
+    </p>
+    <ol>
+      <li>The band at the county fair</li>
+      <li>My cousin's band</li>
+      <li>The band at the county fair, again</li>
+    </ol>
+    <hr class="gc-hr-flames">
+    <p>Keep scrolling...</p>
+    <p style="height: 60vh">...</p>
+    <p>You made it to the bottom! <a href="#">Back to the top</a></p>
+  </main>
+</body>
+</html>
