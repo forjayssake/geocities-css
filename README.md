@@ -7,8 +7,9 @@ GeoCities in the late 1990s: tiled backgrounds, rainbow dividers,
 It uses modern CSS, so pages built with it work on current browsers and
 devices, including phones.
 
-> **Status:** early development. The base styles and the classic theme work;
-> components, themes and images are still to come. See [PLAN.md](PLAN.md).
+> **Status:** early development. The base styles, the classic theme and the
+> core components work; more themes, layouts, images and the JavaScript
+> add-on are still to come. See [PLAN.md](PLAN.md).
 
 ## Quick start (planned)
 
@@ -48,7 +49,8 @@ npm run lint    # check the CSS in src/
 npm run build   # write dist/ from src/
 ```
 
-Open [demo/index.html](demo/index.html) in a browser to see the result. The
+Open [demo/index.html](demo/index.html) in a browser to see the result, and
+[demo/components.html](demo/components.html) for every component. The
 source lives in `src/`, and `dist/` is built from it and committed.
 
 ## Background

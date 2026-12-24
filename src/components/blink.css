@@ -1,0 +1,24 @@
+/* Blinking text, the CSS replacement for <blink>.
+
+   <span class="gc-blink">Hot!</span>
+
+   It blinks once a second, well under the limit of three flashes a second
+   in WCAG 2.3.1. It fades with opacity, so screen readers still read it.
+   With reduced motion it stays on. */
+@layer gc.components {
+  .gc-blink {
+    animation: gc-blink 1s step-end infinite;
+  }
+
+  @keyframes gc-blink {
+    50% {
+      opacity: 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gc-blink {
+      animation: none;
+    }
+  }
+}

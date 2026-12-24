@@ -1,0 +1,34 @@
+/* A flashing "NEW!" label to put next to links.
+
+   <a href="cats.html">My cats</a> <span class="gc-new">New!</span>
+
+   The colors swap once a second. With reduced motion they stay still. */
+@layer gc.components {
+  .gc-new {
+    display: inline-block;
+    padding: 0 0.3em;
+    background: #c00;
+    color: #ff0;
+    font-family: var(--gc-font-ui, sans-serif);
+    font-size: 0.75em;
+    font-style: italic;
+    font-weight: bold;
+    line-height: 1.4;
+    text-transform: uppercase;
+    vertical-align: 0.15em;
+    animation: gc-new-flash 1s step-end infinite;
+  }
+
+  @keyframes gc-new-flash {
+    50% {
+      background: #ff0;
+      color: #c00;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gc-new {
+      animation: none;
+    }
+  }
+}

@@ -1,0 +1,85 @@
+/* Fancy horizontal rules. Use them on <hr>.
+
+   <hr class="gc-hr-rainbow">
+
+   gc-hr-image draws any image repeated across the page: set --gc-hr-image
+   (and --gc-hr-size for its height), for example to an animated GIF. */
+@layer gc.components {
+  :is(
+      .gc-hr-rainbow,
+      .gc-hr-fire,
+      .gc-hr-thick,
+      .gc-hr-dotted,
+      .gc-hr-dashed,
+      .gc-hr-double,
+      .gc-hr-stars,
+      .gc-hr-image
+    ) {
+    height: auto;
+    border: 0;
+    background: none;
+  }
+
+  .gc-hr-rainbow {
+    height: var(--gc-hr-size, 4px);
+    background: linear-gradient(
+      90deg,
+      #f00,
+      #f90,
+      #ff0,
+      #0c0,
+      #00f,
+      #4b0082,
+      #90c
+    );
+  }
+
+  .gc-hr-fire {
+    height: var(--gc-hr-size, 6px);
+    background: linear-gradient(#ff0, #f90 40%, #f00 75%, #900);
+  }
+
+  .gc-hr-thick {
+    border-top: 2px solid var(--gc-bevel-shadow, #808080);
+    border-bottom: 2px solid var(--gc-bevel-light, #fff);
+  }
+
+  .gc-hr-dotted {
+    border-top: var(--gc-hr-size, 3px) dotted currentcolor;
+  }
+
+  .gc-hr-dashed {
+    border-top: var(--gc-hr-size, 3px) dashed currentcolor;
+  }
+
+  .gc-hr-double {
+    border-top: var(--gc-hr-size, 4px) double currentcolor;
+  }
+
+  /* Stars in the middle of the line. The empty alt text stops screen
+     readers from reading out the stars. */
+  .gc-hr-stars {
+    overflow: visible;
+    color: var(--gc-hr-color, currentcolor);
+    text-align: center;
+  }
+
+  .gc-hr-stars::before {
+    content: "\2605   \2605   \2605";
+    content: "\2605   \2605   \2605" / "";
+    letter-spacing: 0.5em;
+    white-space: pre;
+  }
+
+  .gc-hr-image {
+    height: var(--gc-hr-size, 16px);
+    background: var(--gc-hr-image, none) repeat-x center;
+    image-rendering: pixelated;
+  }
+
+  /* A shorter, centered rule, like <hr width="50%">. */
+  .gc-hr-half {
+    width: 50%;
+    margin-inline: auto;
+  }
+}

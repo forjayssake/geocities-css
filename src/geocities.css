@@ -8,10 +8,22 @@
 @layer gc.reset, gc.base, gc.themes, gc.layout, gc.components, gc.utilities;
 
 @import "./base/reset.css";
+@import "./base/bevels.css";
 @import "./base/typography.css";
 @import "./base/tables.css";
 @import "./base/forms.css";
 @import "./themes/classic.css";
 @import "./layout/page.css";
+@import "./components/marquee.css";
+@import "./components/blink.css";
+@import "./components/rainbow.css";
+@import "./components/dividers.css";
+@import "./components/box.css";
+@import "./components/button.css";
+@import "./components/counter.css";
+@import "./components/webring.css";
+@import "./components/badge.css";
+@import "./components/new.css";
+@import "./components/construction.css";
 @import "./utilities/text.css";
 @import "./utilities/helpers.css";

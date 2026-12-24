@@ -1,0 +1,103 @@
+/* Rainbow text.
+
+   <h1 class="gc-rainbow">Welcome!</h1>
+
+   The default colors are dark enough to read on light backgrounds. Use
+   gc-rainbow-bright on dark backgrounds. Set --gc-rainbow to use your own
+   gradient. gc-rainbow-animate makes the colors flow. */
+@layer gc.components {
+  .gc-rainbow {
+    --gc-rainbow: linear-gradient(
+      90deg,
+      #c00,
+      #c50,
+      #970,
+      #070,
+      #00c,
+      #4b0082,
+      #808
+    );
+  }
+
+  .gc-rainbow-bright {
+    --gc-rainbow: linear-gradient(
+      90deg,
+      #f33,
+      #f90,
+      #ff0,
+      #3f3,
+      #3cf,
+      #99f,
+      #f6f
+    );
+  }
+
+  /* fit-content makes the gradient span the text rather than the whole line
+     when the class is on a block such as a heading. */
+  .gc-rainbow,
+  .gc-rainbow-bright {
+    width: fit-content;
+    max-width: 100%;
+    background-image: var(--gc-rainbow);
+    background-clip: text;
+    box-decoration-break: clone;
+    color: transparent;
+  }
+
+  .gc-rainbow-animate {
+    background-repeat: repeat-x;
+    background-size: 200% 100%;
+    animation: gc-rainbow-flow 4s linear infinite;
+  }
+
+  /* The gradient's first and last colors differ, so the animated version
+     mirrors it to loop without a seam. */
+  .gc-rainbow.gc-rainbow-animate {
+    --gc-rainbow: linear-gradient(
+      90deg,
+      #c00,
+      #c50,
+      #970,
+      #070,
+      #00c,
+      #4b0082,
+      #808,
+      #c00
+    );
+  }
+
+  .gc-rainbow-bright.gc-rainbow-animate {
+    --gc-rainbow: linear-gradient(
+      90deg,
+      #f33,
+      #f90,
+      #ff0,
+      #3f3,
+      #3cf,
+      #99f,
+      #f6f,
+      #f33
+    );
+  }
+
+  @keyframes gc-rainbow-flow {
+    to {
+      background-position: -200% 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gc-rainbow-animate {
+      animation: none;
+    }
+  }
+
+  /* High-contrast modes ignore the gradient; show plain text instead. */
+  @media (forced-colors: active) {
+    .gc-rainbow,
+    .gc-rainbow-bright {
+      background: none;
+      color: CanvasText;
+    }
+  }
+}

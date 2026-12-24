@@ -10,13 +10,7 @@
     border-radius: 0;
     background: var(--gc-face, #c0c0c0);
     color: var(--gc-face-text, #000);
-    box-shadow: var(
-      --gc-bevel-out,
-      inset -1px -1px #0a0a0a,
-      inset 1px 1px #fff,
-      inset -2px -2px #808080,
-      inset 2px 2px #dfdfdf
-    );
+    box-shadow: var(--gc-bevel-out-shadow);
     cursor: pointer;
   }
 
@@ -25,13 +19,7 @@
   ::file-selector-button:active {
     padding: calc(0.25em + 1px) calc(1em - 1px) calc(0.25em - 1px)
       calc(1em + 1px);
-    box-shadow: var(
-      --gc-bevel-in,
-      inset -1px -1px #fff,
-      inset 1px 1px #0a0a0a,
-      inset -2px -2px #dfdfdf,
-      inset 2px 2px #808080
-    );
+    box-shadow: var(--gc-bevel-in-shadow);
   }
 
   button:focus-visible,
@@ -61,13 +49,7 @@
     border-radius: 0;
     background: var(--gc-field, #fff);
     color: var(--gc-field-text, #000);
-    box-shadow: var(
-      --gc-bevel-field,
-      inset -1px -1px #fff,
-      inset 1px 1px #808080,
-      inset -2px -2px #dfdfdf,
-      inset 2px 2px #0a0a0a
-    );
+    box-shadow: var(--gc-bevel-field-shadow);
   }
 
   input[type="checkbox"],

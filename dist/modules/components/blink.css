@@ -1,0 +1,1 @@
+@layer gc.reset, gc.base, gc.themes, gc.layout, gc.components, gc.utilities;@layer gc.components{.gc-blink{animation:1s step-end infinite gc-blink}@keyframes gc-blink{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.gc-blink{animation:none}}}

@@ -1,0 +1,60 @@
+/* A webring navigation bar.
+
+   <nav class="gc-webring" aria-label="Cat Lovers webring">
+     <p class="gc-webring-title">
+       This site is a member of the <a href="#">Cat Lovers Webring</a>
+     </p>
+     <ul class="gc-webring-links">
+       <li><a href="#" rel="prev">&lt;&lt; Prev</a></li>
+       <li><a href="#">Random</a></li>
+       <li><a href="#">List Sites</a></li>
+       <li><a href="#" rel="next">Next &gt;&gt;</a></li>
+     </ul>
+   </nav> */
+@layer gc.components {
+  .gc-webring {
+    display: block;
+    max-width: 32rem;
+    margin: 1rem auto;
+    padding: 0.5rem 0.75rem;
+    background: var(--gc-face, #c0c0c0);
+    color: var(--gc-face-text, #000);
+    box-shadow: var(--gc-bevel-out-shadow);
+    font-family: var(--gc-font-ui, sans-serif);
+    font-size: 0.9rem;
+    text-align: center;
+  }
+
+  .gc-webring a {
+    color: var(--gc-webring-link, #00e);
+  }
+
+  .gc-webring a:visited {
+    color: var(--gc-webring-link-visited, #551a8b);
+  }
+
+  .gc-webring-title {
+    margin: 0 0 0.25rem;
+    font-weight: bold;
+  }
+
+  .gc-webring-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .gc-webring-links a {
+    display: inline-block;
+    padding: 0.25rem 0.4rem;
+  }
+
+  .gc-webring-links li + li::before {
+    content: "|";
+    content: "|" / "";
+    color: var(--gc-bevel-shadow, #808080);
+  }
+}

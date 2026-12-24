@@ -19,6 +19,8 @@
     --gc-font-body: "Times New Roman", times, serif;
     --gc-font-heading: "Times New Roman", times, serif;
     --gc-font-mono: "Courier New", courier, monospace;
+    --gc-font-ui: "MS Sans Serif", "Microsoft Sans Serif", tahoma, arial,
+      sans-serif;
 
     /* Window chrome: button faces, fields and bevel colors. */
     --gc-face: #c0c0c0;
@@ -26,11 +28,20 @@
     --gc-field: #fff;
     --gc-field-text: #000;
     --gc-bevel-light: #fff;
+    --gc-bevel-highlight: #dfdfdf;
     --gc-bevel-shadow: #808080;
+    --gc-bevel-dark: #0a0a0a;
 
-    /* A solid panel placed behind text on busy backgrounds. */
-    --gc-panel: transparent;
-    --gc-panel-text: inherit;
+    /* Window title bars. */
+    --gc-title-bg: linear-gradient(90deg, #000080, #1084d0);
+    --gc-title-text: #fff;
+
+    /* The gc-page column, and the solid gc-panel used behind text on busy
+       backgrounds. */
+    --gc-page-bg: transparent;
+    --gc-page-text: inherit;
+    --gc-panel-bg: #fff;
+    --gc-panel-text: #000;
 
     /* Page width, as on an 800x600 monitor. */
     --gc-page-width: 760px;
@@ -45,7 +56,6 @@
   /* The other common default: a plain white page. */
   .gc-theme-white {
     --gc-bg: #fff;
-    --gc-panel: transparent;
 
     background-color: var(--gc-bg);
     color: var(--gc-text);

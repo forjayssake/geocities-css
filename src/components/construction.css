@@ -1,0 +1,33 @@
+/* An "Under Construction" banner with a hazard-stripe border.
+
+   <div class="gc-construction">
+     This page is under construction! Check back soon!
+   </div> */
+@layer gc.components {
+  .gc-construction {
+    display: block;
+    margin-block: 1rem;
+    padding: 0.75rem 1rem;
+    border: 10px solid #000;
+    border-image: repeating-linear-gradient(
+        -45deg,
+        #000 0 10px,
+        #ffd800 10px 20px
+      )
+      10;
+    background: #ffd800;
+    color: #000;
+    font-family: var(--gc-font-ui, sans-serif);
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+  }
+
+  .gc-construction > :first-child {
+    margin-top: 0;
+  }
+
+  .gc-construction > :last-child {
+    margin-bottom: 0;
+  }
+}

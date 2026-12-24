@@ -1,0 +1,85 @@
+/* Beveled boxes and windows.
+
+   <div class="gc-box">Raised panel</div>
+   <div class="gc-box-inset">Sunken panel</div>
+   <section class="gc-window">
+     <h2 class="gc-window-title">My Links</h2>
+     <div class="gc-window-body">...</div>
+   </section>
+   <div class="gc-panel">Solid background, for text on busy tiles</div> */
+@layer gc.components {
+  .gc-box {
+    padding: 0.75rem 1rem;
+    background: var(--gc-face, #c0c0c0);
+    color: var(--gc-face-text, #000);
+    box-shadow: var(--gc-bevel-out-shadow);
+  }
+
+  .gc-box-inset {
+    padding: 0.75rem 1rem;
+    background: var(--gc-field, #fff);
+    color: var(--gc-field-text, #000);
+    box-shadow: var(--gc-bevel-field-shadow);
+  }
+
+  .gc-window {
+    padding: 3px;
+    background: var(--gc-face, #c0c0c0);
+    color: var(--gc-face-text, #000);
+    box-shadow: var(--gc-bevel-out-shadow);
+  }
+
+  .gc-window-title {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0;
+    padding: 0.2em 0.4em;
+    background: var(--gc-title-bg, #000080);
+    color: var(--gc-title-text, #fff);
+    font-family: var(--gc-font-ui, sans-serif);
+    font-size: 1rem;
+    font-weight: bold;
+    line-height: 1.3;
+  }
+
+  /* A decorative close button. */
+  .gc-window-title::after {
+    content: "\00D7";
+    content: "\00D7" / "";
+    display: inline-grid;
+    place-items: center;
+    width: 1.1em;
+    height: 1em;
+    background: var(--gc-face, #c0c0c0);
+    color: var(--gc-face-text, #000);
+    box-shadow: var(--gc-bevel-out-shadow);
+    font-size: 0.9em;
+    line-height: 1;
+  }
+
+  .gc-window-body {
+    padding: 0.75rem;
+  }
+
+  .gc-window-body > :first-child,
+  .gc-box > :first-child,
+  .gc-box-inset > :first-child,
+  .gc-panel > :first-child {
+    margin-top: 0;
+  }
+
+  .gc-window-body > :last-child,
+  .gc-box > :last-child,
+  .gc-box-inset > :last-child,
+  .gc-panel > :last-child {
+    margin-bottom: 0;
+  }
+
+  .gc-panel {
+    padding: 1rem;
+    background: var(--gc-panel-bg, #fff);
+    color: var(--gc-panel-text, #000);
+  }
+}

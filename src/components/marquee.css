@@ -1,0 +1,116 @@
+/* Scrolling text, the CSS replacement for <marquee>.
+
+   <div class="gc-marquee" tabindex="0"><span>Welcome to my page!</span></div>
+
+   Put the text in a child element. Hovering or focusing the marquee pauses
+   it, so add tabindex="0" to let keyboard users pause it too. With reduced
+   motion the text stands still and wraps. */
+@layer gc.components {
+  .gc-marquee {
+    --gc-marquee-duration: 12s;
+
+    display: block;
+    container-type: inline-size;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .gc-marquee > * {
+    display: inline-block;
+    animation: gc-marquee-left var(--gc-marquee-duration) linear infinite;
+  }
+
+  .gc-marquee-slow {
+    --gc-marquee-duration: 24s;
+  }
+
+  .gc-marquee-fast {
+    --gc-marquee-duration: 6s;
+  }
+
+  /* Scrolls left to right. */
+  .gc-marquee-right > * {
+    animation-direction: reverse;
+  }
+
+  /* Bounces between the edges, like behavior="alternate". */
+  .gc-marquee-alternate > * {
+    animation-name: gc-marquee-bounce;
+    animation-direction: alternate;
+  }
+
+  /* Scrolls upward through a box of fixed height. */
+  .gc-marquee-up,
+  .gc-marquee-down {
+    container-type: size;
+    height: var(--gc-marquee-height, 8em);
+    white-space: normal;
+  }
+
+  .gc-marquee-up > *,
+  .gc-marquee-down > * {
+    display: block;
+    animation-name: gc-marquee-up;
+  }
+
+  .gc-marquee-down > * {
+    animation-direction: reverse;
+  }
+
+  .gc-marquee:hover > *,
+  .gc-marquee:focus-within > * {
+    animation-play-state: paused;
+  }
+
+  .gc-marquee:focus-visible {
+    outline: 2px dotted var(--gc-focus, currentcolor);
+    outline-offset: 2px;
+  }
+
+  @keyframes gc-marquee-left {
+    from {
+      transform: translateX(100cqw);
+    }
+
+    to {
+      transform: translateX(-100%);
+    }
+  }
+
+  @keyframes gc-marquee-bounce {
+    from {
+      transform: translateX(0);
+    }
+
+    to {
+      transform: translateX(calc(100cqw - 100%));
+    }
+  }
+
+  @keyframes gc-marquee-up {
+    from {
+      transform: translateY(100cqh);
+    }
+
+    to {
+      transform: translateY(-100%);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gc-marquee {
+      white-space: normal;
+    }
+
+    .gc-marquee-up,
+    .gc-marquee-down {
+      container-type: normal;
+      height: auto;
+    }
+
+    .gc-marquee > * {
+      animation: none;
+      transform: none;
+    }
+  }
+}

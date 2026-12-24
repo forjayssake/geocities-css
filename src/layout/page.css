@@ -5,8 +5,8 @@
     max-width: var(--gc-page-width, 760px);
     margin-inline: auto;
     padding: 0.5rem 1rem 2rem;
-    background: var(--gc-panel, transparent);
-    color: var(--gc-panel-text, inherit);
+    background: var(--gc-page-bg, transparent);
+    color: var(--gc-page-text, inherit);
   }
 
   .gc-page-wide {

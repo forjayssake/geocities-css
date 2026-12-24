@@ -6,7 +6,7 @@
     text-align: center;
   }
 
-  .gc-center > :is(table, form, fieldset, .gc-block) {
+  .gc-center > :is(table, form, fieldset, .gc-block, .gc-rainbow, .gc-rainbow-bright) {
     margin-inline: auto;
   }
 

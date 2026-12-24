@@ -1,0 +1,28 @@
+/* Shared 3D bevels, built from the four --gc-bevel-* colors.
+   They are declared on every element, rather than once on :root, so that a
+   theme class anywhere on the page recolors the bevels inside it. To change
+   the colors, set --gc-bevel-light, -highlight, -shadow and -dark. */
+@layer gc.base {
+  *,
+  ::before,
+  ::after,
+  ::file-selector-button {
+    /* Raised, like a button. */
+    --gc-bevel-out-shadow: inset -1px -1px var(--gc-bevel-dark, #0a0a0a),
+      inset 1px 1px var(--gc-bevel-light, #fff),
+      inset -2px -2px var(--gc-bevel-shadow, #808080),
+      inset 2px 2px var(--gc-bevel-highlight, #dfdfdf);
+
+    /* Pressed in, like a button being clicked. */
+    --gc-bevel-in-shadow: inset -1px -1px var(--gc-bevel-light, #fff),
+      inset 1px 1px var(--gc-bevel-dark, #0a0a0a),
+      inset -2px -2px var(--gc-bevel-highlight, #dfdfdf),
+      inset 2px 2px var(--gc-bevel-shadow, #808080);
+
+    /* Sunken, like a text field. */
+    --gc-bevel-field-shadow: inset -1px -1px var(--gc-bevel-light, #fff),
+      inset 1px 1px var(--gc-bevel-shadow, #808080),
+      inset -2px -2px var(--gc-bevel-highlight, #dfdfdf),
+      inset 2px 2px var(--gc-bevel-dark, #0a0a0a);
+  }
+}

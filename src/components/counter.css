@@ -1,0 +1,65 @@
+/* Hit counters. The number goes in the HTML.
+
+   <span class="gc-counter">004211</span>
+
+   For separate digit tiles, wrap each digit in a span:
+   <span class="gc-counter gc-counter-odometer">
+     <span>0</span><span>0</span><span>4</span><span>2</span>...
+   </span>
+
+   Colors: gc-counter-red, gc-counter-amber. Styles: gc-counter-odometer. */
+@layer gc.components {
+  .gc-counter {
+    --gc-counter-bg: #000;
+    --gc-counter-text: #3f3;
+
+    display: inline-flex;
+    gap: 2px;
+    padding: 0.2em 0.4em;
+    background: var(--gc-counter-bg);
+    color: var(--gc-counter-text);
+    box-shadow: var(--gc-bevel-field-shadow);
+    font-family: var(--gc-font-mono, monospace);
+    font-size: 1.25rem;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+    letter-spacing: 0.12em;
+    text-shadow: 0 0 0.25em currentcolor;
+    vertical-align: middle;
+  }
+
+  .gc-counter-red {
+    --gc-counter-text: #f33;
+  }
+
+  .gc-counter-amber {
+    --gc-counter-text: #fb0;
+  }
+
+  .gc-counter > span {
+    display: inline-block;
+    min-width: 1ch;
+    text-align: center;
+  }
+
+  /* White digits on dark tiles, like a car's mileage counter. */
+  .gc-counter-odometer {
+    --gc-counter-text: #fff;
+
+    padding: 3px;
+    letter-spacing: 0;
+    text-shadow: none;
+  }
+
+  .gc-counter-odometer > span {
+    min-width: 1.3em;
+    padding: 0.2em 0.1em;
+    background: linear-gradient(#555, #111 45%, #000 55%, #444);
+  }
+
+  /* The last digit is often red on a real odometer. */
+  .gc-counter-odometer > span:last-child {
+    background: linear-gradient(#c33, #600 45%, #500 55%, #a22);
+  }
+}

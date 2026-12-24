@@ -1,0 +1,31 @@
+/* Makes a link look like a beveled button. <button> elements already look
+   like this.
+
+   <a class="gc-button" href="guestbook.html">Sign my guestbook</a> */
+@layer gc.components {
+  .gc-button,
+  .gc-button:visited {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.25rem;
+    margin-block: 0.125rem;
+    padding: 0.25em 1em;
+    background: var(--gc-face, #c0c0c0);
+    color: var(--gc-face-text, #000);
+    box-shadow: var(--gc-bevel-out-shadow);
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .gc-button:active {
+    padding: calc(0.25em + 1px) calc(1em - 1px) calc(0.25em - 1px)
+      calc(1em + 1px);
+    box-shadow: var(--gc-bevel-in-shadow);
+  }
+
+  .gc-button:focus-visible {
+    outline: 2px dotted var(--gc-focus, #000);
+    outline-offset: 2px;
+  }
+}
