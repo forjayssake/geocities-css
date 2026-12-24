@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Welcome to Dave's Homepage!!!</title>
   <link rel="stylesheet" href="../dist/geocities.css">
+  <script src="../dist/geocities.global.js" defer></script>
 </head>
-<body class="gc-theme-classic">
+<body class="gc-theme-classic" data-gc-trail="sparkle" data-gc-status="Welcome to Dave's Homepage!">
   <script>
     // Demo only: ?theme=area51 shows this page in another theme.
     const theme = new URLSearchParams(location.search).get("theme");
@@ -28,6 +29,8 @@
       <p>This page is under construction! Check back soon!</p>
     </div>
 
+    <p class="gc-center gc-bold" data-gc-greeting="{greeting}, visitor! Thanks for stopping by.">Hello, visitor!</p>
+
     <p>
       Hi! My name is Dave and this is my very first homepage on the
       <b>World Wide Web</b>. I made it all by myself in Notepad. Here you
@@ -36,7 +39,7 @@
       you go!
     </p>
 
-    <h2>About Me</h2>
+    <h2 data-gc-typewriter>About Me</h2>
     <ul>
       <li>I live in Ohio with my two cats, Mittens and Mr. Whiskers</li>
       <li>I like <a href="#links">surfing the web</a>, X-Files and pizza <span class="gc-new">New!</span></li>
@@ -102,14 +105,23 @@
       <p class="gc-webring-title">This site is a member of the <a href="#">Cat Lovers Webring</a></p>
       <ul class="gc-webring-links">
         <li><a href="#" rel="prev">&lt;&lt; Prev</a></li>
-        <li><a href="#">Random</a></li>
-        <li><a href="#">List Sites</a></li>
+        <li><a href="#ring-sites" data-gc-webring-random="#ring-sites">Random</a></li>
+        <li><a href="#ring-sites">List Sites</a></li>
         <li><a href="#" rel="next">Next &gt;&gt;</a></li>
       </ul>
     </nav>
+    <details class="gc-center">
+      <summary>Sites in the Cat Lovers Webring</summary>
+      <ul id="ring-sites" class="gc-nav">
+        <li><a href="components.html">The Component Page</a></li>
+        <li><a href="themes.html">The Theme Page</a></li>
+        <li><a href="frames.html">Dave's Frames Page</a></li>
+        <li><a href="layouts.html">Dave's Table Layout</a></li>
+      </ul>
+    </details>
 
     <footer class="gc-center gc-size-2">
-      <p>You are visitor number <span class="gc-counter">004211</span></p>
+      <p>You are visitor number <span class="gc-counter" data-gc-counter>000000</span></p>
       <ul class="gc-badges">
         <li><a href="#"><img class="gc-badge" src="../assets/img/badge-notepad.gif" alt="Made with Notepad"></a></li>
         <li><a href="#"><img class="gc-badge" src="../assets/img/badge-any-browser.gif" alt="Best viewed with any browser"></a></li>
@@ -131,7 +143,7 @@
         <a href="?theme=athens">Athens</a> |
         <a href="?theme=sunsetstrip">SunsetStrip</a>
       </p>
-      <p class="gc-font-courier">Last updated: December 24, 1998</p>
+      <p class="gc-font-courier" data-gc-updated>Last updated: December 24, 1998</p>
       <address><picture><source srcset="../assets/gif/still/email.gif" media="(prefers-reduced-motion: reduce)"><img src="../assets/gif/email.gif" alt="" width="26" height="18"></picture> E-mail me at <a href="mailto:dave@example.com">dave@example.com</a></address>
     </footer>
   </main>

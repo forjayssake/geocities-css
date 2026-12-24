@@ -7,9 +7,8 @@ GeoCities in the late 1990s: tiled backgrounds, rainbow dividers,
 It uses modern CSS, so pages built with it work on current browsers and
 devices, including phones.
 
-> **Status:** early development. The base styles, components, themes,
-> layouts and images work; the JavaScript add-on is still to come. See
-> [PLAN.md](PLAN.md).
+> **Status:** early development. Everything in the plan works; polish,
+> docs and the 1.0 release are next. See [PLAN.md](PLAN.md).
 
 ## Quick start
 
@@ -65,8 +64,34 @@ Once released, it will also be on npm as `remembering-gc`:
 npm install remembering-gc
 ```
 
-An optional script, `geocities.js`, adds effects CSS can't do on its own,
-such as cursor trails and hit counters.
+## JavaScript add-on (optional)
+
+Pages look right without it. It adds the few effects CSS can't do, and each
+one runs only where you ask for it with a `data-gc-*` attribute:
+
+```html
+<script src="dist/geocities.global.js" defer></script>
+
+<body data-gc-trail="sparkle" data-gc-status="Welcome to my page!">
+  <p data-gc-greeting>Hello!</p>
+  You are visitor <span class="gc-counter" data-gc-counter>000000</span>
+```
+
+| Attribute | What it does |
+|---|---|
+| `data-gc-trail="sparkle"` | sparkles (or `star`, `heart`) follow the mouse; never on touch screens |
+| `data-gc-counter` | counts visits in this browser, or shows a number from `data-gc-counter-url` |
+| `data-gc-typewriter` | types the text out letter by letter |
+| `data-gc-status="..."` | scrolls a message through the tab title |
+| `data-gc-webring-random="#list"` | a "Random" link to a site from a list |
+| `data-gc-greeting` | "Good morning, visitor!" by the visitor's clock |
+| `data-gc-updated` | the date the page was last changed |
+
+Moving effects are off for people who turn off motion. Use
+`dist/geocities.global.js` with `defer` (it also works for pages opened from
+your own disk), or import `dist/geocities.js` as an ES module. Each feature
+is also on its own in `dist/js/`. Add `data-gc-manual` to `<html>` to stop
+it running by itself, then call `init()` when you are ready.
 
 ## Features (planned)
 
@@ -81,7 +106,8 @@ such as cursor trails and hit counters.
 
 ```sh
 npm install
-npm run check   # lint, check theme contrast, then build
+npm run check   # lint, check theme contrast, test, then build
+npm test        # test the JavaScript add-on
 npm run lint    # check the CSS in src/
 npm run build   # write dist/ from src/
 npm run assets  # redraw every image in assets/ (needs Python 3 and Pillow)

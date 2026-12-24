@@ -153,8 +153,10 @@ Each component works without JavaScript and has a reduced-motion fallback.
 Part of 1.0. A separate file, `dist/geocities.js` (plus `.min.js`), with no
 dependencies. Pages look right without it; it only adds behavior.
 
-- Loaded with `<script type="module" src="geocities.js">`; each feature is
-  turned on by a `data-gc-*` attribute, so nothing runs unless asked for
+- Loaded with `<script type="module" src="geocities.js">`, or as a classic
+  script, `geocities.global.js`, because browsers will not load ES modules
+  from pages opened from disk; each feature is turned on by a `data-gc-*`
+  attribute, so nothing runs unless asked for
 - Every feature respects `prefers-reduced-motion` and can be stopped
 - Also importable one feature at a time as ES modules
 
