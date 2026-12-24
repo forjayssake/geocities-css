@@ -1,0 +1,53 @@
+/* The default look: Netscape gray, black text, blue links.
+   Every theme sets these same properties. The :root rule makes this the
+   default when no theme class is used. */
+@layer gc.themes {
+  :root,
+  .gc-theme-classic {
+    --gc-bg: #c0c0c0;
+    --gc-bg-image: none;
+    --gc-bg-attachment: scroll;
+    --gc-text: #000;
+    --gc-heading: inherit;
+    --gc-link: #00e;
+    --gc-link-visited: #551a8b;
+    --gc-link-hover: #00e;
+    --gc-link-active: #e00;
+    --gc-mark: #ff0;
+    --gc-accent: #000080;
+    --gc-focus: #000;
+    --gc-font-body: "Times New Roman", times, serif;
+    --gc-font-heading: "Times New Roman", times, serif;
+    --gc-font-mono: "Courier New", courier, monospace;
+
+    /* Window chrome: button faces, fields and bevel colors. */
+    --gc-face: #c0c0c0;
+    --gc-face-text: #000;
+    --gc-field: #fff;
+    --gc-field-text: #000;
+    --gc-bevel-light: #fff;
+    --gc-bevel-shadow: #808080;
+
+    /* A solid panel placed behind text on busy backgrounds. */
+    --gc-panel: transparent;
+    --gc-panel-text: inherit;
+
+    /* Page width, as on an 800x600 monitor. */
+    --gc-page-width: 760px;
+  }
+
+  .gc-theme-classic {
+    background-color: var(--gc-bg);
+    background-image: var(--gc-bg-image);
+    color: var(--gc-text);
+  }
+
+  /* The other common default: a plain white page. */
+  .gc-theme-white {
+    --gc-bg: #fff;
+    --gc-panel: transparent;
+
+    background-color: var(--gc-bg);
+    color: var(--gc-text);
+  }
+}

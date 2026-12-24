@@ -1,0 +1,68 @@
+/* Fonts and sizes. The gc-size-* classes match <font size="1"> to "7". */
+@layer gc.utilities {
+  .gc-font-times {
+    font-family: "Times New Roman", times, serif;
+  }
+
+  .gc-font-arial {
+    font-family: arial, helvetica, sans-serif;
+  }
+
+  .gc-font-verdana {
+    font-family: verdana, geneva, tahoma, sans-serif;
+  }
+
+  .gc-font-courier {
+    font-family: "Courier New", courier, monospace;
+  }
+
+  .gc-font-comic {
+    font-family: "Comic Sans MS", "Comic Sans", "Comic Neue", "Chalkboard SE",
+      chalkboard, cursive;
+  }
+
+  .gc-font-impact {
+    font-family: impact, haettenschweiler, "Arial Narrow Bold", "Arial Black",
+      sans-serif;
+  }
+
+  .gc-size-1 {
+    font-size: x-small;
+  }
+
+  .gc-size-2 {
+    font-size: small;
+  }
+
+  .gc-size-3 {
+    font-size: medium;
+  }
+
+  .gc-size-4 {
+    font-size: large;
+  }
+
+  .gc-size-5 {
+    font-size: x-large;
+  }
+
+  .gc-size-6 {
+    font-size: xx-large;
+  }
+
+  .gc-size-7 {
+    font-size: clamp(xx-large, 1rem + 5vw, xxx-large);
+  }
+
+  .gc-bold {
+    font-weight: bold;
+  }
+
+  .gc-italic {
+    font-style: italic;
+  }
+
+  .gc-underline {
+    text-decoration: underline;
+  }
+}

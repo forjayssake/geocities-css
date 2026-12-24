@@ -1,0 +1,15 @@
+/* A centered fixed-width column that goes full width on small screens. */
+@layer gc.layout {
+  .gc-page {
+    width: 100%;
+    max-width: var(--gc-page-width, 760px);
+    margin-inline: auto;
+    padding: 0.5rem 1rem 2rem;
+    background: var(--gc-panel, transparent);
+    color: var(--gc-panel-text, inherit);
+  }
+
+  .gc-page-wide {
+    --gc-page-width: 1000px;
+  }
+}

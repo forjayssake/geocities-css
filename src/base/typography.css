@@ -1,0 +1,86 @@
+/* Body text, headings, links and dividers, as Netscape Navigator drew them. */
+@layer gc.base {
+  body {
+    margin: 0.5rem;
+    background-color: var(--gc-bg, #c0c0c0);
+    background-image: var(--gc-bg-image, none);
+    background-repeat: repeat;
+    background-attachment: var(--gc-bg-attachment, scroll);
+    color: var(--gc-text, #000);
+    font-family: var(--gc-font-body, "Times New Roman", times, serif);
+    font-size: 1rem;
+    line-height: 1.35;
+    overflow-wrap: break-word;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--gc-heading, inherit);
+    font-family: var(--gc-font-heading, inherit);
+    line-height: 1.15;
+  }
+
+  /* Big headings shrink on small screens so they never overflow. */
+  h1 {
+    font-size: clamp(1.75rem, 1.1rem + 3.5vw, 2.25rem);
+  }
+
+  h2 {
+    font-size: clamp(1.4rem, 1rem + 2vw, 1.6rem);
+  }
+
+  a {
+    color: var(--gc-link, #00e);
+  }
+
+  a:visited {
+    color: var(--gc-link-visited, #551a8b);
+  }
+
+  a:hover {
+    color: var(--gc-link-hover, var(--gc-link, #00e));
+  }
+
+  a:active {
+    color: var(--gc-link-active, #e00);
+  }
+
+  a:focus-visible {
+    outline: 2px dotted currentcolor;
+    outline-offset: 2px;
+  }
+
+  /* The engraved two-tone rule of a default <hr>. */
+  hr {
+    height: 0;
+    margin-block: 1em;
+    border: 0;
+    border-top: 1px solid var(--gc-bevel-shadow, #808080);
+    border-bottom: 1px solid var(--gc-bevel-light, #fff);
+  }
+
+  pre,
+  code,
+  kbd,
+  samp,
+  tt {
+    font-family: var(--gc-font-mono, "Courier New", courier, monospace);
+  }
+
+  pre {
+    overflow-x: auto;
+  }
+
+  mark {
+    background: var(--gc-mark, #ff0);
+    color: #000;
+  }
+
+  address {
+    font-style: italic;
+  }
+}

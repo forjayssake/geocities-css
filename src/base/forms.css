@@ -1,0 +1,95 @@
+/* Buttons and fields in the Windows 95 style. */
+@layer gc.base {
+  button,
+  input:is([type="button"], [type="submit"], [type="reset"]),
+  ::file-selector-button {
+    min-height: 2.25rem;
+    margin-block: 0.125rem;
+    padding: 0.25em 1em;
+    border: 0;
+    border-radius: 0;
+    background: var(--gc-face, #c0c0c0);
+    color: var(--gc-face-text, #000);
+    box-shadow: var(
+      --gc-bevel-out,
+      inset -1px -1px #0a0a0a,
+      inset 1px 1px #fff,
+      inset -2px -2px #808080,
+      inset 2px 2px #dfdfdf
+    );
+    cursor: pointer;
+  }
+
+  button:active,
+  input:is([type="button"], [type="submit"], [type="reset"]):active,
+  ::file-selector-button:active {
+    padding: calc(0.25em + 1px) calc(1em - 1px) calc(0.25em - 1px)
+      calc(1em + 1px);
+    box-shadow: var(
+      --gc-bevel-in,
+      inset -1px -1px #fff,
+      inset 1px 1px #0a0a0a,
+      inset -2px -2px #dfdfdf,
+      inset 2px 2px #808080
+    );
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px dotted var(--gc-focus, #000);
+    outline-offset: 2px;
+  }
+
+  button:disabled,
+  input:disabled,
+  select:disabled,
+  textarea:disabled {
+    color: var(--gc-bevel-shadow, #808080);
+    text-shadow: 1px 1px var(--gc-bevel-light, #fff);
+    cursor: not-allowed;
+  }
+
+  input:not([type="button"], [type="submit"], [type="reset"], [type="checkbox"], [type="radio"], [type="range"], [type="color"], [type="file"], [type="image"]),
+  select,
+  textarea {
+    max-width: 100%;
+    min-height: 2.25rem;
+    padding: 0.2em 0.35em;
+    border: 0;
+    border-radius: 0;
+    background: var(--gc-field, #fff);
+    color: var(--gc-field-text, #000);
+    box-shadow: var(
+      --gc-bevel-field,
+      inset -1px -1px #fff,
+      inset 1px 1px #808080,
+      inset -2px -2px #dfdfdf,
+      inset 2px 2px #0a0a0a
+    );
+  }
+
+  input[type="checkbox"],
+  input[type="radio"] {
+    width: 1.1em;
+    height: 1.1em;
+    accent-color: var(--gc-accent, #000080);
+  }
+
+  /* min-inline-size: 0 stops wide fields from pushing the fieldset past the
+     edge of a small screen. */
+  fieldset {
+    min-inline-size: 0;
+    margin-inline: 0;
+    border: 1px solid;
+    border-color: var(--gc-bevel-shadow, #808080) var(--gc-bevel-light, #fff)
+      var(--gc-bevel-light, #fff) var(--gc-bevel-shadow, #808080);
+    box-shadow: 1px 1px var(--gc-bevel-light, #fff),
+      inset 1px 1px var(--gc-bevel-light, #fff);
+  }
+
+  legend {
+    padding-inline: 0.25em;
+  }
+}

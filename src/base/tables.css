@@ -1,0 +1,31 @@
+/* Tables look like <table border="1">: a raised outer frame and sunken
+   cells. */
+@layer gc.base {
+  table {
+    border: 1px solid;
+    border-color: var(--gc-bevel-light, #fff) var(--gc-bevel-shadow, #808080)
+      var(--gc-bevel-shadow, #808080) var(--gc-bevel-light, #fff);
+    border-spacing: 2px;
+    border-collapse: separate;
+    max-width: 100%;
+  }
+
+  th,
+  td {
+    padding: 0.25em 0.4em;
+    border: 1px solid;
+    border-color: var(--gc-bevel-shadow, #808080) var(--gc-bevel-light, #fff)
+      var(--gc-bevel-light, #fff) var(--gc-bevel-shadow, #808080);
+    text-align: start;
+    vertical-align: top;
+  }
+
+  th {
+    font-weight: bold;
+  }
+
+  caption {
+    padding-block: 0.25em;
+    font-weight: bold;
+  }
+}

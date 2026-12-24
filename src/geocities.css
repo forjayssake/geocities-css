@@ -1,0 +1,17 @@
+/*!
+ * remembering-gc: GeoCities-style CSS, built with modern CSS.
+ * Public domain (The Unlicense).
+ */
+
+/* Layer order. Anything outside these layers, such as a site's own CSS,
+   always wins over the framework. */
+@layer gc.reset, gc.base, gc.themes, gc.layout, gc.components, gc.utilities;
+
+@import "./base/reset.css";
+@import "./base/typography.css";
+@import "./base/tables.css";
+@import "./base/forms.css";
+@import "./themes/classic.css";
+@import "./layout/page.css";
+@import "./utilities/text.css";
+@import "./utilities/helpers.css";

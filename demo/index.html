@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome to Dave's Homepage!!!</title>
+  <link rel="stylesheet" href="../dist/geocities.css">
+</head>
+<body class="gc-theme-classic">
+  <main class="gc-page">
+    <div class="gc-center">
+      <h1 class="gc-font-comic">Welcome to Dave's Homepage!!!</h1>
+      <p class="gc-size-2"><i>Best viewed in Netscape Navigator 4.0 at 800x600</i></p>
+    </div>
+
+    <hr>
+
+    <p>
+      Hi! My name is Dave and this is my very first homepage on the
+      <b>World Wide Web</b>. I made it all by myself in Notepad. Here you
+      will find stuff about my cats, my favorite bands and my collection
+      of <mark>really cool</mark> links. Please sign my guestbook before
+      you go!
+    </p>
+
+    <h2>About Me</h2>
+    <ul>
+      <li>I live in Ohio with my two cats, Mittens and Mr. Whiskers</li>
+      <li>I like <a href="#links">surfing the web</a>, X-Files and pizza</li>
+      <li>My computer is a Pentium 166 with <tt>32 MB</tt> of RAM!</li>
+    </ul>
+
+    <h2 id="links">My Favorite Links</h2>
+    <div class="gc-table-scroll gc-center">
+      <table>
+        <caption>Cool Sites</caption>
+        <thead>
+          <tr><th>Site</th><th>What it is</th><th>Rating</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="#">The Cat Page</a></td><td>Pictures of cats</td><td>5 stars</td></tr>
+          <tr><td><a href="#">X-Files Fan Club</a></td><td>The truth is out there</td><td>5 stars</td></tr>
+          <tr><td><a href="#">Pizza Reviews</a></td><td>Every pizza in Ohio</td><td>4 stars</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Sign My Guestbook</h2>
+    <form class="gc-center" onsubmit="return false">
+      <fieldset>
+        <legend>Your details</legend>
+        <p>
+          <label for="gb-name">Name:</label><br>
+          <input id="gb-name" name="name" type="text" size="30">
+        </p>
+        <p>
+          <label for="gb-email">E-mail:</label><br>
+          <input id="gb-email" name="email" type="email" size="30">
+        </p>
+        <p>
+          <label for="gb-from">Where did you find my page?</label><br>
+          <select id="gb-from" name="from">
+            <option>A webring</option>
+            <option>Yahoo!</option>
+            <option>AltaVista</option>
+            <option>A friend told me</option>
+          </select>
+        </p>
+        <p>
+          <label for="gb-msg">Message:</label><br>
+          <textarea id="gb-msg" name="message" rows="4" cols="34"></textarea>
+        </p>
+        <p>
+          <label><input type="checkbox" name="public" checked> Show my message to everyone</label>
+        </p>
+        <p>
+          <button type="submit">Sign Guestbook</button>
+          <button type="reset">Clear</button>
+          <button type="button" disabled>View Guestbook</button>
+        </p>
+      </fieldset>
+    </form>
+
+    <hr>
+
+    <footer class="gc-center gc-size-2">
+      <p class="gc-font-courier">Last updated: December 24, 1998</p>
+      <address>E-mail me at <a href="mailto:dave@example.com">dave@example.com</a></address>
+    </footer>
+  </main>
+</body>
+</html>

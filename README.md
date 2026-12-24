@@ -7,12 +7,13 @@ GeoCities in the late 1990s: tiled backgrounds, rainbow dividers,
 It uses modern CSS, so pages built with it work on current browsers and
 devices, including phones.
 
-> **Status:** early planning. Nothing is ready to use yet. See [PLAN.md](PLAN.md).
+> **Status:** early development. The base styles and the classic theme work;
+> components, themes and images are still to come. See [PLAN.md](PLAN.md).
 
 ## Quick start (planned)
 
 ```html
-<link rel="stylesheet" href="geocities.css">
+<link rel="stylesheet" href="dist/geocities.css">
 
 <body class="gc-theme-area51">
   <h1 class="gc-rainbow">Welcome to My Homepage!!!</h1>
@@ -38,6 +39,17 @@ such as cursor trails and hit counters.
 - A library of original animated GIFs and static images, free to use
 - Responsive layouts and accessibility support, including
   `prefers-reduced-motion`
+
+## Development
+
+```sh
+npm install
+npm run lint    # check the CSS in src/
+npm run build   # write dist/ from src/
+```
+
+Open [demo/index.html](demo/index.html) in a browser to see the result. The
+source lives in `src/`, and `dist/` is built from it and committed.
 
 ## Background
 
