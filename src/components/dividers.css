@@ -2,6 +2,9 @@
 
    <hr class="gc-hr-rainbow">
 
+   gc-hr-flames, gc-hr-construction and gc-hr-rainbow-gif use the animated
+   GIFs in assets/gif/, and switch to still frames with reduced motion.
+
    gc-hr-image draws any image repeated across the page: set --gc-hr-image
    (and --gc-hr-size for its height), for example to an animated GIF. */
 @layer gc.components {
@@ -13,7 +16,10 @@
       .gc-hr-dashed,
       .gc-hr-double,
       .gc-hr-stars,
-      .gc-hr-image
+      .gc-hr-image,
+      .gc-hr-flames,
+      .gc-hr-construction,
+      .gc-hr-rainbow-gif
     ) {
     height: auto;
     border: 0;
@@ -71,10 +77,41 @@
     white-space: pre;
   }
 
-  .gc-hr-image {
+  .gc-hr-image,
+  .gc-hr-flames,
+  .gc-hr-construction,
+  .gc-hr-rainbow-gif {
     height: var(--gc-hr-size, 16px);
     background: var(--gc-hr-image, none) repeat-x center;
     image-rendering: pixelated;
+  }
+
+  .gc-hr-flames {
+    --gc-hr-image: url("gc-assets/gif/hr-flames.gif");
+  }
+
+  .gc-hr-construction {
+    --gc-hr-image: url("gc-assets/gif/hr-construction.gif");
+    --gc-hr-size: 6px;
+  }
+
+  .gc-hr-rainbow-gif {
+    --gc-hr-image: url("gc-assets/gif/hr-rainbow.gif");
+    --gc-hr-size: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gc-hr-flames {
+      --gc-hr-image: url("gc-assets/gif/still/hr-flames.gif");
+    }
+
+    .gc-hr-construction {
+      --gc-hr-image: url("gc-assets/gif/still/hr-construction.gif");
+    }
+
+    .gc-hr-rainbow-gif {
+      --gc-hr-image: url("gc-assets/gif/still/hr-rainbow.gif");
+    }
   }
 
   /* A shorter, centered rule, like <hr width="50%">. */

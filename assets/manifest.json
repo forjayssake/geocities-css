@@ -1,0 +1,417 @@
+[
+  {
+    "name": "under-construction",
+    "file": "assets/gif/under-construction.gif",
+    "kind": "animated",
+    "width": 100,
+    "height": 50,
+    "frames": 2,
+    "alt": "Under construction",
+    "still": "assets/gif/still/under-construction.gif",
+    "loop_ms": 900
+  },
+  {
+    "name": "construction-worker",
+    "file": "assets/gif/construction-worker.gif",
+    "kind": "animated",
+    "width": 32,
+    "height": 32,
+    "frames": 4,
+    "alt": "Construction worker digging",
+    "still": "assets/gif/still/construction-worker.gif",
+    "loop_ms": 880
+  },
+  {
+    "name": "email",
+    "file": "assets/gif/email.gif",
+    "kind": "animated",
+    "width": 26,
+    "height": 18,
+    "frames": 12,
+    "alt": "E-mail me",
+    "still": "assets/gif/still/email.gif",
+    "loop_ms": 960
+  },
+  {
+    "name": "mailbox",
+    "file": "assets/gif/mailbox.gif",
+    "kind": "animated",
+    "width": 26,
+    "height": 26,
+    "frames": 2,
+    "alt": "Mailbox",
+    "still": "assets/gif/still/mailbox.gif",
+    "loop_ms": 1200
+  },
+  {
+    "name": "new",
+    "file": "assets/gif/new.gif",
+    "kind": "animated",
+    "width": 23,
+    "height": 11,
+    "frames": 2,
+    "alt": "New!",
+    "still": "assets/gif/still/new.gif",
+    "loop_ms": 1000
+  },
+  {
+    "name": "hr-rainbow",
+    "file": "assets/gif/hr-rainbow.gif",
+    "kind": "divider",
+    "width": 64,
+    "height": 4,
+    "frames": 8,
+    "alt": "",
+    "still": "assets/gif/still/hr-rainbow.gif",
+    "loop_ms": 800
+  },
+  {
+    "name": "hr-flames",
+    "file": "assets/gif/hr-flames.gif",
+    "kind": "divider",
+    "width": 32,
+    "height": 16,
+    "frames": 10,
+    "alt": "",
+    "still": "assets/gif/still/hr-flames.gif",
+    "loop_ms": 800
+  },
+  {
+    "name": "hr-construction",
+    "file": "assets/gif/hr-construction.gif",
+    "kind": "divider",
+    "width": 16,
+    "height": 6,
+    "frames": 4,
+    "alt": "",
+    "still": "assets/gif/still/hr-construction.gif",
+    "loop_ms": 480
+  },
+  {
+    "name": "fire",
+    "file": "assets/gif/fire.gif",
+    "kind": "animated",
+    "width": 24,
+    "height": 32,
+    "frames": 10,
+    "alt": "Fire",
+    "still": "assets/gif/still/fire.gif",
+    "loop_ms": 800
+  },
+  {
+    "name": "globe",
+    "file": "assets/gif/globe.gif",
+    "kind": "animated",
+    "width": 32,
+    "height": 32,
+    "frames": 16,
+    "alt": "Spinning globe",
+    "still": "assets/gif/still/globe.gif",
+    "loop_ms": 1600
+  },
+  {
+    "name": "ufo",
+    "file": "assets/gif/ufo.gif",
+    "kind": "animated",
+    "width": 32,
+    "height": 20,
+    "frames": 6,
+    "alt": "Flying saucer",
+    "still": "assets/gif/still/ufo.gif",
+    "loop_ms": 720
+  },
+  {
+    "name": "sparkle",
+    "file": "assets/gif/sparkle.gif",
+    "kind": "animated",
+    "width": 15,
+    "height": 15,
+    "frames": 6,
+    "alt": "Sparkle",
+    "still": "assets/gif/still/sparkle.gif",
+    "loop_ms": 540
+  },
+  {
+    "name": "arrow",
+    "file": "assets/gif/arrow.gif",
+    "kind": "animated",
+    "width": 24,
+    "height": 15,
+    "frames": 6,
+    "alt": "Arrow pointing right",
+    "still": "assets/gif/still/arrow.gif",
+    "loop_ms": 540
+  },
+  {
+    "name": "welcome",
+    "file": "assets/gif/welcome.gif",
+    "kind": "animated",
+    "width": 100,
+    "height": 22,
+    "frames": 175,
+    "alt": "Welcome to my homepage!",
+    "still": "assets/gif/still/welcome.gif",
+    "loop_ms": 8750
+  },
+  {
+    "name": "bg-stars",
+    "file": "assets/img/bg-stars.gif",
+    "kind": "background",
+    "width": 96,
+    "height": 96,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "bg-gold-stars",
+    "file": "assets/img/bg-gold-stars.gif",
+    "kind": "background",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "bg-circuit",
+    "file": "assets/img/bg-circuit.gif",
+    "kind": "background",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "bg-gingham",
+    "file": "assets/img/bg-gingham.gif",
+    "kind": "background",
+    "width": 16,
+    "height": 16,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "bg-hearts",
+    "file": "assets/img/bg-hearts.gif",
+    "kind": "background",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "bg-sparkles",
+    "file": "assets/img/bg-sparkles.gif",
+    "kind": "background",
+    "width": 48,
+    "height": 48,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "bg-clouds",
+    "file": "assets/img/bg-clouds.gif",
+    "kind": "background",
+    "width": 96,
+    "height": 64,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "bg-parchment",
+    "file": "assets/img/bg-parchment.gif",
+    "kind": "background",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "bg-flames",
+    "file": "assets/img/bg-flames.gif",
+    "kind": "background",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "badge-any-browser",
+    "file": "assets/img/badge-any-browser.gif",
+    "kind": "badge",
+    "width": 88,
+    "height": 31,
+    "frames": 1,
+    "alt": "Best viewed with any browser"
+  },
+  {
+    "name": "badge-notepad",
+    "file": "assets/img/badge-notepad.gif",
+    "kind": "badge",
+    "width": 88,
+    "height": 31,
+    "frames": 1,
+    "alt": "Made with Notepad"
+  },
+  {
+    "name": "badge-800x600",
+    "file": "assets/img/badge-800x600.gif",
+    "kind": "badge",
+    "width": 88,
+    "height": 31,
+    "frames": 1,
+    "alt": "Best viewed at 800x600"
+  },
+  {
+    "name": "badge-html",
+    "file": "assets/img/badge-html.gif",
+    "kind": "badge",
+    "width": 88,
+    "height": 31,
+    "frames": 1,
+    "alt": "Hand-coded HTML 3.2"
+  },
+  {
+    "name": "badge-guestbook",
+    "file": "assets/img/badge-guestbook.gif",
+    "kind": "badge",
+    "width": 88,
+    "height": 31,
+    "frames": 1,
+    "alt": "Sign my guestbook"
+  },
+  {
+    "name": "badge-webring",
+    "file": "assets/img/badge-webring.gif",
+    "kind": "badge",
+    "width": 88,
+    "height": 31,
+    "frames": 1,
+    "alt": "Webring member"
+  },
+  {
+    "name": "badge-email",
+    "file": "assets/img/badge-email.gif",
+    "kind": "badge",
+    "width": 88,
+    "height": 31,
+    "frames": 1,
+    "alt": "E-mail me"
+  },
+  {
+    "name": "badge-y2k",
+    "file": "assets/img/badge-y2k.gif",
+    "kind": "badge",
+    "width": 88,
+    "height": 31,
+    "frames": 1,
+    "alt": "Y2K compliant"
+  },
+  {
+    "name": "badge-no-frames",
+    "file": "assets/img/badge-no-frames.gif",
+    "kind": "badge",
+    "width": 88,
+    "height": 31,
+    "frames": 1,
+    "alt": "No frames, ever!"
+  },
+  {
+    "name": "badge-remembering-gc",
+    "file": "assets/img/badge-remembering-gc.gif",
+    "kind": "badge",
+    "width": 88,
+    "height": 31,
+    "frames": 1,
+    "alt": "Made with remembering-gc"
+  },
+  {
+    "name": "bullet-red",
+    "file": "assets/img/bullet-red.gif",
+    "kind": "bullet",
+    "width": 13,
+    "height": 13,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "bullet-blue",
+    "file": "assets/img/bullet-blue.gif",
+    "kind": "bullet",
+    "width": 13,
+    "height": 13,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "bullet-green",
+    "file": "assets/img/bullet-green.gif",
+    "kind": "bullet",
+    "width": 13,
+    "height": 13,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "bullet-gold",
+    "file": "assets/img/bullet-gold.gif",
+    "kind": "bullet",
+    "width": 13,
+    "height": 13,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "bullet-purple",
+    "file": "assets/img/bullet-purple.gif",
+    "kind": "bullet",
+    "width": 13,
+    "height": 13,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "bullet-star",
+    "file": "assets/img/bullet-star.gif",
+    "kind": "bullet",
+    "width": 11,
+    "height": 11,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "bullet-arrow",
+    "file": "assets/img/bullet-arrow.gif",
+    "kind": "bullet",
+    "width": 10,
+    "height": 11,
+    "frames": 1,
+    "alt": ""
+  },
+  {
+    "name": "award-cool-site",
+    "file": "assets/img/award-cool-site.gif",
+    "kind": "award",
+    "width": 72,
+    "height": 84,
+    "frames": 1,
+    "alt": "Cool Site award"
+  },
+  {
+    "name": "award-top-5",
+    "file": "assets/img/award-top-5.gif",
+    "kind": "award",
+    "width": 72,
+    "height": 84,
+    "frames": 1,
+    "alt": "Top 5% of the web award"
+  },
+  {
+    "name": "counter-digits",
+    "file": "assets/img/counter-digits.gif",
+    "kind": "misc",
+    "width": 120,
+    "height": 16,
+    "frames": 1,
+    "alt": "Hit counter digits 0 to 9"
+  }
+]

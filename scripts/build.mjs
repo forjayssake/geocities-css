@@ -4,7 +4,7 @@
 //   dist/modules/**.css       each source file on its own, minified
 import { bundle } from "lightningcss";
 import { mkdir, readdir, rm, writeFile } from "node:fs/promises";
-import { dirname, join, relative } from "node:path";
+import { dirname, join, posix, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -53,7 +53,16 @@ async function cssFiles(dir) {
   return out;
 }
 
+// Source files refer to images as url("gc-assets/..."). Each output file
+// gets the path from its own folder to assets/, because browsers resolve
+// url() relative to the stylesheet.
+function linkAssets(path, code) {
+  const rel = relative(dirname(path), join(root, "assets")).split(sep).join(posix.sep);
+  return code.replace(/url\((["']?)gc-assets\//g, `url($1${rel}/`);
+}
+
 async function write(path, code) {
+  code = linkAssets(path, code);
   await mkdir(dirname(path), { recursive: true });
   await writeFile(path, code);
   console.log(`${relative(root, path)}  ${(code.length / 1024).toFixed(1)} kB`);

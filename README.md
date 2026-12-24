@@ -47,10 +47,17 @@ such as cursor trails and hit counters.
 npm install
 npm run lint    # check the CSS in src/
 npm run build   # write dist/ from src/
+npm run assets  # redraw every image in assets/ (needs Python 3 and Pillow)
 ```
 
 Open [demo/index.html](demo/index.html) in a browser to see the result, and
-[demo/components.html](demo/components.html) for every component. The
+[demo/components.html](demo/components.html) for every component and
+[docs/assets.html](docs/assets.html) for every image.
+
+The images are drawn by Python scripts in `assets/src/`, so change a script
+and run `npm run assets` rather than editing a GIF by hand. In CSS source,
+refer to an image as `url("gc-assets/gif/name.gif")`; the build turns that
+into the right relative path for each output file. The
 source lives in `src/`, and `dist/` is built from it and committed.
 
 ## Background

@@ -188,8 +188,9 @@ First set (about 40 images):
 
 - **Animated:** under construction (worker and sign), spinning email
   envelope, flaming divider, rainbow bar, spinning globe, blinking "NEW!",
-  flying UFO, dancing figure, fire, sparkles, rotating skull, scrolling
-  "Welcome", hit-counter digits, animated arrow, mailbox with flag
+  flying UFO, fire, sparkles, scrolling "Welcome", animated arrow, mailbox
+  with flag. Done in milestone 3, along with a hazard-stripe divider and
+  hit-counter digits. Still to draw: dancing figure, rotating skull.
 - **Static:** tiled backgrounds for each theme (stars, clouds, parchment,
   circuit board, gingham, flames), 88×31 badges, bullet icons, "Best viewed
   in" buttons, guestbook and webring buttons, award plaques
